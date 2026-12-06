@@ -2,20 +2,7 @@
 
 This directory contains the manuscript and reproducible materials for *Differentiable anisotropic variogram fitting and kriging from non-negative spectra*. It provides the submission manuscript, the source of a general-purpose geostatistical package, a paper-specific adapter layer, experiment scripts, result data, and the minimal data needed to redraw the figures.
 
-## 1. Manuscript
-
-The submission manuscript is `manuscript/manuscript.tex`, typeset in the Elsevier CAS single-column layout and compiled with pdfLaTeX + BibTeX. The corresponding PDF is included for convenience; the `.tex` source is authoritative for any edits. The main text contains 4 figures and 3 tables, and the appendix contains 3 figures and 3 tables. The template class, style files, `cas-refs.bib` bibliography, and all printed figures are bundled, so compilation requires no external resources.
-
-Run the following from `manuscript/`:
-
-```bash
-pdflatex manuscript.tex && bibtex manuscript \
-  && pdflatex manuscript.tex && pdflatex manuscript.tex
-```
-
-Compilation uses only standard TeX commands; no scripts need to be run and no figures need to be regenerated.
-
-## 2. Package layout
+## 1. Package layout
 
 | Path | Contents |
 |---|---|
@@ -27,14 +14,14 @@ Compilation uses only standard TeX commands; no scripts need to be run and no fi
 | `notebooks/` | Six group-level aggregate notebooks and two spatial-field readers; all display results as inline tables and figures |
 | `outputs/` | `stage1/` per-field raw long tables, `stage2/spatial/` four-window spatial results, `stage3/` morphology and ablation results |
 
-## 3. Environment and dependencies
+## 2. Environment and dependencies
 
 - Numerical recomputation: Python 3.10+ with `numpy`, `scipy`, `jax`, and `jaxlib`.
 - Figure redrawing: additionally `matplotlib` and `tifffile`; rebuilding the DEM from public tiles additionally requires `imagecodecs`.
 - Running notebooks: additionally `pandas`, `matplotlib`, `jupyter`, `nbconvert`, `nbformat`, and `ipykernel`.
 - Experiments use the JAX CPU backend by default; no GPU is required. The scripts add `krigax/src` to the module search path, so `krigax` need not be installed to run them; `pytest` is needed only for the package's own tests.
 
-## 4. Reproduction workflow
+## 3. Reproduction workflow
 
 The sole source of truth for the printed numbers is the per-field raw long tables in `outputs/stage1/`, and the spatial results are governed by the data in `outputs/stage2/spatial/`. `python reproduce.py` runs only the bundled DEM inventory check and the table recomputation; `python reproduce.py --list` prints the full dependency-ordered command sequence without executing it. The two default checks do not refit any model; the full sequence contains one fitting step (step 2b):
 
@@ -45,7 +32,7 @@ The sole source of truth for the printed numbers is the per-field raw long table
 
 The notebooks include their rendered tables and figures, so they can be inspected without starting a kernel; executing the cells recomputes every displayed value from the bundled data.
 
-## 5. Data and code availability
+## 4. Data and code availability
 
 DEM data come from the public Copernicus DEM GLO-30 product; synthetic fields are generated from analytic spectra with fixed random seeds and do not depend on external data. The complete repository (data, notebooks, experiment scripts, and `krigax` source) is available at:
 
