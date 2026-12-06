@@ -1,0 +1,36 @@
+# 投稿包 git 工作区：只忽略运行产物与本地临时文件。
+# 发布过滤由 tools/release_common.py 统一执行，首行含 # @temporary 的
+# 脚本一律不进 MANIFEST.sha256 与 ZIP（即使被 git 跟踪）。
+
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+
+# LaTeX 编译中间产物（保留 .tex / .bib / .cls / .bst / .sty）
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.abs
+*.pdf
+# manuscript/stix.sty
+# manuscript/figs/*
+manuscript/
+*.png
+*.jpeg
+
+~$*
+.CAG*
+.w*
+outputs/*
+
+*_tmp.py
+*_temp.py
+scratch_*.py
+*.log
+*.zip
