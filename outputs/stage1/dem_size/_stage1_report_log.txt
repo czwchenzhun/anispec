@@ -1,0 +1,2 @@
+tasks=36 rows=288 cols=30 mats=360 non-finite=0 inconsistent=0
+wrote raw_size.csv | mats_all.csv | stage1_summary.md

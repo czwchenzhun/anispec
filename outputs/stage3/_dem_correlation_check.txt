@@ -1,0 +1,60 @@
+== sparse: Spearman rank correlations (n=8 windows) ==
+   descriptor     change        rho          p
+   A_var_mid      Mat       +0.3333     0.4198
+   A_var_mid      Mats      -0.3810     0.3518
+   A_var_mid      IsoS      +0.4286     0.2894
+   A_var_mid      const     -0.5238     0.1827
+   relief_m       Mat       -0.6190     0.1017
+   relief_m       Mats      -0.3333     0.4198
+   relief_m       IsoS      -0.1667     0.6932
+   relief_m       const     -0.8810     0.0039
+   rough          Mat       +0.1667     0.6932
+   rough          Mats      +0.1429     0.7358
+   rough          IsoS      +0.1905     0.6514
+   rough          const     +0.9762     0.0000
+   smallest p among paired changes: 0.1017
+
+== fig:dem_morph annotations ==
+   (i) A vs Mat    rho=+0.3333 p=0.4198
+   (j) A vs Mats   rho=-0.3810 p=0.3518
+   (k) A vs const  rho=-0.5238 p=0.1827
+
+== dense: Spearman rank correlations (n=8 windows) ==
+   descriptor     change        rho          p
+   A_var_mid      Mat       +0.7619     0.0280
+   A_var_mid      Mats      +0.1429     0.7358
+   A_var_mid      IsoS      +0.5238     0.1827
+   A_var_mid      const     -0.4286     0.2894
+   relief_m       Mat       +0.0476     0.9108
+   relief_m       Mats      +0.5000     0.2070
+   relief_m       IsoS      +0.8571     0.0065
+   relief_m       const     -0.5000     0.2070
+   rough          Mat       -0.5000     0.2070
+   rough          Mats      -0.5714     0.1390
+   rough          IsoS      -0.9286     0.0009
+   rough          const     +0.5476     0.1600
+   smallest p among paired changes: 0.0009
+
+== Win counts (descriptive; windows were selected, not sampled) ==
+   sparse all         vs Mat   5/8 median -4.19%
+   sparse all         vs Mats  7/8 median -3.74%
+   sparse all         vs IsoS  6/8 median -6.36%
+   sparse directional vs Mat   2/4 median -2.23%
+   sparse directional vs Mats  3/4 median -9.71%
+   sparse directional vs IsoS  2/4 median -4.95%
+   sparse weak        vs Mat   3/4 median -4.19%
+   sparse weak        vs Mats  4/4 median -2.56%
+   sparse weak        vs IsoS  4/4 median -6.36%
+   dense  all         vs Mat   8/8 median -39.99%
+   dense  all         vs Mats  6/8 median -4.64%
+   dense  all         vs IsoS  3/8 median +4.19%
+   dense  directional vs Mat   4/4 median -33.34%
+   dense  directional vs Mats  2/4 median +4.42%
+   dense  directional vs IsoS  0/4 median +36.33%
+   dense  weak        vs Mat   4/4 median -49.20%
+   dense  weak        vs Mats  4/4 median -10.22%
+   dense  weak        vs IsoS  3/4 median -6.54%
+
+== Clean-protocol cross-check, n=64 (D1_loess, D2_qilian, D3_nemount, D4_shills) ==
+   AniS vs Mats paired changes: +3.06, -7.79, -16.25, -0.27
+   wins 3/4, median -4.03%

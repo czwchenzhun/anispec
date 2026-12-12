@@ -1,0 +1,11 @@
+task,model,K,loss_wls,loss_joint,steps,rel,selected
+D3_nemount_w16,Mats,2,0.00645853,,,,0
+D3_nemount_w16,Mats,3,0.00451873,,,,0
+D3_nemount_w16,Mats,4,0.00451843,,,,0
+D3_nemount_w16,Mats,5,0.00352336,,,,0
+D3_nemount_w16,Mats,6,0.00352075,,,,1
+D3_nemount_w16,Mats_prime,2,0.00645853,0.05111565,800,2.9e-07,0
+D3_nemount_w16,Mats_prime,3,0.00451873,0.04980649,1200,6.813e-05,0
+D3_nemount_w16,Mats_prime,4,0.00451843,0.04980555,1200,6.836e-05,0
+D3_nemount_w16,Mats_prime,5,0.00352336,0.04574015,800,0.0015971,1
+D3_nemount_w16,Mats_prime,6,0.00352075,0.04578938,800,0.00054943,0

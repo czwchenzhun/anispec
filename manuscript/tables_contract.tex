@@ -1,0 +1,147 @@
+% =====================================================================
+% Printed-table numerical contract for the anispec submission package.
+%
+% This file contains ONLY the six tabular environments that carry the
+% printed numbers of the submission manuscript, in document order, each
+% preceded by its LaTeX label. It is the input read by
+% scripts/verify_results.py (function table_rows), which recomputes every
+% printed value from the per-field raw long tables under outputs/stage1/
+% and the bundled result files under outputs/stage2/ and outputs/stage3/.
+%
+% The full manuscript text is submitted separately through the editorial
+% system and is deliberately not part of this public repository. This
+% file contains no prose, figures, bibliography or narrative text.
+%
+% Generated as a byte-identical extract of the printed tables; do not edit
+% the numbers by hand, so that the verification contract stays exact.
+% =====================================================================
+
+\label{tab:sparse_map}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{Interpolation RMSE} & \multicolumn{4}{c}{$\overline{\sigma_K^2}$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Conditioning / window & Mat & Mats($K$) & IsoS & AniS & Mat & Mats($K$) & IsoS & AniS\\
+\midrule
+\multicolumn{9}{l}{\emph{Sparse: \num{64} random conditioning points}}\\
+D1 Loess Plateau & 1.0831 & \textbf{1.0486} & 1.4993 & 1.0813 & 0.622 & 0.642 & \textbf{0.218} & 0.507 \\
+D2 Qilian Mts. & \textbf{1.2625} & 1.2881 & 1.5095 & 1.2655 & 0.491 & 0.381 & \textbf{0.306} & 0.450 \\
+D3 NE Mountains & 1.0948 & 1.1316 & 0.9608 & \textbf{0.9581} & \textbf{0.200} & 0.438 & 0.550 & 0.468 \\
+D4 SC Hills & 1.0335 & \textbf{0.8519} & 0.9537 & 0.9163 & \textbf{0.191} & 0.459 & 0.277 & 0.245 \\
+\midrule
+\multicolumn{9}{l}{\emph{Dense: about \num{25}\,\% of grid points as conditioning points}}\\
+D1 Loess Plateau & 0.5128 & 0.2801 & 0.2645 & \textbf{0.2534} & 0.527 & 0.088 & 0.118 & \textbf{0.071} \\
+D2 Qilian Mts. & 0.2564 & 0.1268 & \textbf{0.1074} & 0.1276 & 0.236 & 0.039 & 0.036 & \textbf{0.026} \\
+D3 NE Mountains & 0.3077 & 0.1715 & \textbf{0.1172} & 0.1304 & 0.117 & 0.057 & 0.043 & \textbf{0.038} \\
+D4 SC Hills & 0.2981 & 0.1379 & \textbf{0.1133} & 0.1185 & 0.086 & 0.044 & 0.036 & \textbf{0.034} \\
+\bottomrule
+\end{tabular}
+
+\label{tab:sparse_n}
+\begin{tabular}{rc|cccccccc|cccc}
+\toprule
+ & & \multicolumn{8}{c}{Interpolation RMSE} & \multicolumn{4}{c}{Joint-calib.\ gain $\Delta$ (\%)} \\
+\cmidrule(lr){3-10}\cmidrule(lr){11-14}
+$n$ & Effective lags & Mat & Mat$^{\prime}$ & Mats($K$) & Mats$^{\prime}(K)$ & IsoS & IsoS$^{\prime}$ & AniS & AniS$^{\prime}$ & Mat & Mats & IsoS & AniS \\
+\midrule
+\num{32} & \numrange{92}{125} & 0.946 & 0.938 & 0.927 & \textbf{0.930} & 1.104 & 0.967 & \textbf{0.915} & 0.950 & \num{+0.8} & \num{-0.3} & \num{+12.4} & \num{-3.8} \\
+\num{64} & \numrange{392}{436} & 0.859 & 0.804 & 0.865 & 0.807 & 1.060 & \textbf{0.803} & \textbf{0.814} & 0.816 & \num{+6.4} & \num{+6.7} & \num{+24.2} & \num{-0.2} \\
+\num{128} & \numrange{1365}{1522} & 0.732 & \textbf{0.638} & 0.692 & 0.677 & 0.785 & 0.668 & \textbf{0.650} & 0.650 & \num{+12.8} & \num{+2.2} & \num{+14.9} & \num{0.0} \\
+\num{256} & \numrange{2857}{2960} & 0.687 & 0.526 & 0.572 & 0.530 & 0.552 & 0.514 & \textbf{0.526} & \textbf{0.509} & \num{+23.4} & \num{+7.3} & \num{+6.9} & \num{+3.2} \\
+\num{512} & \numrange{3132}{3275} & 0.559 & 0.433 & 0.479 & 0.390 & 0.407 & 0.390 & \textbf{0.403} & \textbf{0.384} & \num{+22.5} & \num{+18.6} & \num{+4.2} & \num{+4.7} \\
+\num{1024} & \numrange{3132}{3275} & 0.481 & 0.307 & 0.344 & 0.296 & \textbf{0.300} & 0.297 & 0.306 & \textbf{0.293} & \num{+36.2} & \num{+14.0} & \num{+1.0} & \num{+4.2} \\
+\num{2048} & \numrange{3132}{3275} & 0.418 & 0.237 & 0.243 & 0.220 & 0.223 & 0.218 & \textbf{0.218} & \textbf{0.212} & \num{+43.3} & \num{+9.5} & \num{+2.2} & \num{+2.8} \\
+\num{4096} & \numrange{3132}{3275} & 0.344 & 0.186 & 0.189 & 0.168 & \textbf{0.164} & \textbf{0.163} & 0.166 & \textbf{0.163} & \num{+45.9} & \num{+11.1} & \num{+0.6} & \num{+1.8} \\
+\num{8192} & \numrange{3132}{3275} & 0.270 & 0.147 & 0.120 & 0.125 & \textbf{0.119} & \textbf{0.118} & 0.120 & \textbf{0.118} & \num{+45.6} & \num{-4.2} & \num{+0.8} & \num{+1.7} \\
+\bottomrule
+\end{tabular}
+
+\label{tab:dem_morph}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+Window & Cond. & $A$ & Relief & AniS & Mat & Mats & IsoS & $\Delta_{\mathrm{Mat}}$
+ & $\Delta_{\mathrm{Mats}}$ & $\Delta_{\mathrm{IsoS}}$ & $\Delta_{\mathrm{const}}$\\
+ \cmidrule(lr){5-8}\cmidrule(l){9-12}
+ & & & (\si{m}) & \multicolumn{4}{c}{RMSE} & \multicolumn{4}{c}{(\%)}\\
+
+\midrule
+M1 Parallel ridges & \num{64} & 0.529 & 296 & 0.8613 & 0.9690 & 0.9876 & \textbf{0.8378} & \num{-11.1} & \num{-12.8} & \num{+2.8} & \num{-17.5}\\
+M2 Linear footslope & \num{64} & 1.059 & 52 & 1.0161 & \textbf{0.9483} & 1.1549 & 1.0126 & \num{ +7.2} & \num{-12.0} & \num{+0.3} & \num{ -7.0}\\
+M3 Dendritic ridges & \num{64} & 0.397 & 214 & \textbf{0.8674} & 1.0364 & 0.9368 & 0.9758 & \num{-16.3} & \num{-7.4} & \num{-11.1} & \num{-24.3}\\
+M4 Dense gullies & \num{64} & 0.114 & 68 & \textbf{0.9805} & 1.0342 & 1.0295 & 1.0589 & \num{-5.2} & \num{-4.8} & \num{-7.4} & \num{-6.3}\\
+M5 Banded hills & \num{64} & 0.995 & 188 & 0.6415 & \textbf{0.6015} & 0.6252 & 0.7147 & \num{ +6.7} & \num{+2.6} & \num{-10.2} & \num{-44.9}\\
+M6 Dendritic valleys & \num{64} & 0.024 & 143 & \textbf{0.9044} & 0.9960 & 0.9265 & 1.0604 & \num{-9.2} & \num{-2.4} & \num{-14.7} & \num{-11.3}\\
+M7 Disordered gullies & \num{64} & 0.085 & 39 & \textbf{1.0647} & 1.0997 & 1.0826 & 1.0840 & \num{-3.2} & \num{-1.7} & \num{-1.8} & \num{-2.1}\\
+M8 Homogeneous microrelief & \num{64} & 0.069 & 15 & 1.0410 & \textbf{1.0356} & 1.0702 & 1.0995 & \num{ +0.5} & \num{-2.7} & \num{-5.3} & \num{ +0.6}\\
+\midrule
+M1 Parallel ridges & \num{25}\,\% & 0.529 & 296 & 0.1740 & 0.2977 & 0.1792 & \textbf{0.1276} & \num{-41.5} & \num{-2.9} & \num{+36.4} & \num{-82.7}\\
+M2 Linear footslope & \num{25}\,\% & 1.059 & 52 & 0.1551 & 0.2162 & 0.1810 & \textbf{0.1531} & \num{-28.2} & \num{-14.3} & \num{ +1.4} & \num{-84.5}\\
+M3 Dendritic ridges & \num{25}\,\% & 0.397 & 214 & 0.1801 & 0.2925 & 0.1612 & \textbf{0.1322} & \num{-38.4} & \num{+11.7} & \num{+36.2} & \num{-82.0}\\
+M4 Dense gullies & \num{25}\,\% & 0.114 & 68 & \textbf{0.3252} & 0.6498 & 0.3784 & 0.3505 & \num{-49.9} & \num{-14.0} & \num{-7.2} & \num{-67.5}\\
+M5 Banded hills & \num{25}\,\% & 0.995 & 188 & 0.1865 & 0.1930 & 0.1398 & \textbf{0.1128} & \num{-3.4} & \num{+33.4} & \num{+65.3} & \num{-81.4}\\
+M6 Dendritic valleys & \num{25}\,\% & 0.024 & 143 & 0.1704 & 0.3404 & 0.1821 & \textbf{0.1592} & \num{-50.0} & \num{-6.4} & \num{ +7.0} & \num{-83.0}\\
+M7 Disordered gullies & \num{25}\,\% & 0.085 & 39 & \textbf{0.4521} & 0.6887 & 0.5365 & 0.4803 & \num{-34.4} & \num{-15.7} & \num{-5.9} & \num{-54.9}\\
+M8 Homogeneous microrelief & \num{25}\,\% & 0.069 & 15 & \textbf{0.4607} & 0.8937 & 0.4700 & 0.5012 & \num{-48.5} & \num{-2.0} & \num{-8.1} & \num{-54.1}\\
+\bottomrule
+\end{tabular}
+
+\label{tab:A:synth}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{$\varepsilon_{\gamma,\mathrm{ref}}$} & \multicolumn{4}{c}{Interpolation RMSE} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Structure & Mat & Mats & IsoS & AniS & Mat & Mats & IsoS & AniS \\
+\midrule
+S1 ellipse & 0.1664 & 0.1671 & 0.2398 & \textbf{0.1604} & 0.0205 & \textbf{0.0204} & 0.0376 & 0.0211 \\
+S2 Mat\'ern & 0.0955 & \textbf{0.0905} & 0.1242 & 0.0977 & 0.1989 & 0.1569 & 0.1869 & \textbf{0.1499} \\
+S3 cross & 0.1513 & 0.1392 & 0.1686 & \textbf{0.1329} & 0.2221 & \textbf{0.0235} & 0.0298 & 0.0317 \\
+S4 twist & 0.1148 & 0.1062 & 0.0962 & \textbf{0.0743} & 0.1430 & 0.1033 & \textbf{0.0529} & 0.0830 \\
+S5 ring & 0.1188 & 0.1089 & \textbf{0.0557} & 0.0716 & 0.0265 & \textbf{0.0174} & 0.0247 & 0.0426 \\
+S6 star3 & 0.1435 & 0.1413 & 0.1374 & \textbf{0.1361} & 0.1310 & 0.0466 & \textbf{0.0376} & 0.0444 \\
+S7 elliptical ring & 0.1033 & 0.0935 & \textbf{0.0605} & 0.0716 & 0.0867 & 0.0534 & 0.0783 & \textbf{0.0398} \\
+S8 damped ring & 0.0919 & 0.0829 & \textbf{0.0351} & 0.0428 & 0.1022 & 0.0587 & \textbf{0.0470} & 0.0540 \\
+S9 ring 150\,km & 0.0931 & 0.0835 & \textbf{0.0342} & 0.0440 & 0.1025 & 0.0582 & \textbf{0.0471} & 0.0541 \\
+\midrule
+Wins in $\varepsilon_{\gamma,\mathrm{ref}}$ & \num{4} & \num{4} & \num{20} & \num{17} &  &  &  &  \\
+\bottomrule
+\end{tabular}
+
+\label{tab:A:alpha}
+\begin{tabular}{lcccccc}
+\toprule
+Field & $\alpha$ & $L_{\mathrm{WLS}}$ & $\varepsilon_{\gamma,\mathrm{emp}}$ & LOO RMSE & Interpolation RMSE & $\tau^2/\operatorname{Var}(z)$ \\
+\midrule
+D1\_loess & 0.0 & 185.6575 & 10.6912 & 0.4765 & 0.2371 & 0.1037 \\
+D1\_loess & 0.1 & 0.0357 & 0.1482 & 0.4794 & 0.2473 & 0.0200 \\
+D1\_loess & 0.3 & 0.0203 & 0.1117 & 0.4826 & 0.2485 & 0.0200 \\
+D1\_loess & 0.5 & 0.0191 & 0.1085 & 0.4834 & 0.2459 & 0.0200 \\
+D1\_loess & 0.7 & 0.0183 & 0.1060 & 0.4849 & 0.2420 & 0.0200 \\
+D1\_loess & 0.9 & 0.0170 & 0.1022 & 0.4911 & 0.2413 & 0.0200 \\
+D1\_loess & 1.0 & 0.0163 & 0.1001 & 0.5230 & 0.2573 & 0.0266 \\
+S3\_cross & 0.0 & 80.7748 & 8.8713 & 0.0589 & 0.0090 & 0.0200 \\
+S3\_cross & 0.1 & 0.0274 & 0.1632 & 0.0896 & 0.0188 & 0.0200 \\
+S3\_cross & 0.3 & 0.0253 & 0.1570 & 0.0922 & 0.0186 & 0.0200 \\
+S3\_cross & 0.5 & 0.0242 & 0.1534 & 0.0963 & 0.0189 & 0.0200 \\
+S3\_cross & 0.7 & 0.0226 & 0.1483 & 0.1076 & 0.0213 & 0.0200 \\
+S3\_cross & 0.9 & 0.0220 & 0.1463 & 0.1185 & 0.0269 & 0.0200 \\
+S3\_cross & 1.0 & 0.0218 & 0.1458 & 0.1295 & 0.0338 & 0.0200 \\
+\bottomrule
+\end{tabular}
+
+\label{tab:A:tensor}
+\begin{tabular}{llccccc}
+\toprule
+Conditioning & Window & Truth & Mat & Mats & IsoS & AniS \\
+\midrule
+\num{64} points & D1 Loess Plateau & 1.44 & 44.50 & 6.77 & 1.48 & 1.33 \\
+\num{64} points & D2 Qilian Mts. & 1.63 & 14.55 & 15.66 & 1.23 & 3.19 \\
+\num{64} points & D3 NE Mountains & 1.40 & 49.45 & 21.05 & 1.30 & 5.20 \\
+\num{64} points & D4 SC Hills & 1.71 & 16.52 & 2.40 & 1.20 & 1.66 \\
+\midrule
+\num{25}\,\% & D1 Loess Plateau & 1.43 & 1.96 & 1.26 & 1.24 & 1.61 \\
+\num{25}\,\% & D2 Qilian Mts. & 1.63 & 1.50 & 1.88 & 1.91 & 2.32 \\
+\num{25}\,\% & D3 NE Mountains & 1.38 & 2.33 & 1.31 & 1.48 & 1.69 \\
+\num{25}\,\% & D4 SC Hills & 1.72 & 1.42 & 2.32 & 1.84 & 1.92 \\
+\bottomrule
+\end{tabular}
+

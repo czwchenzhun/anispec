@@ -7,7 +7,8 @@ name = "krigax"
 version = "0.1.0"
 description = "JAX-accelerated geostatistics: variogram estimation, kriging and conditional simulation"
 readme = "README.md"
-requires-python = ">=3.10"
+# SciPy >= 1.16 (required below) supports Python >= 3.11 only.
+requires-python = ">=3.11"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "krigax contributors" }]
@@ -16,17 +17,22 @@ classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Science/Research",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering :: GIS",
   "Topic :: Scientific/Engineering :: Mathematics",
 ]
+# SciPy >= 1.16 is required: 1.15.x passes the read-only array returned by
+# np.asarray(jax_array) straight into an in-place update in least_squares,
+# so VariogramBuilder fails with "ValueError: output array is read-only".
+# The bound also keeps the numerical stack consistent with requirements.txt
+# in the submission archive, where all twelve tests pass.
 dependencies = [
-  "jax>=0.4.30",
-  "jaxlib>=0.4.30",
-  "numpy>=1.24",
-  "scipy>=1.10",
+  "jax>=0.6.2",
+  "jaxlib>=0.6.2",
+  "numpy>=2.1",
+  "scipy>=1.16",
 ]
 
 [project.optional-dependencies]

@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "stage": "stage1",
+ "group": "dem_size",
+ "site": "D4_shills",
+ "split": 0,
+ "n": 4096,
+ "protocol_version": 2,
+ "budget": {
+  "particles": 24,
+  "iters": 150,
+  "restarts": 2,
+  "N": 256,
+  "n_starts": 2,
+  "conv": {
+   "chunk": 400,
+   "max_chunks": 12,
+   "tol": 0.002
+  }
+ },
+ "delta": 0.02,
+ "n_lags": 3275,
+ "loocv_n": 600,
+ "n_eval": 4480,
+ "n_pool": 13440,
+ "emp_dev_ref": 0.03615610894081551,
+ "K_selected": {
+  "Mat": "NA",
+  "Mat_prime": "NA",
+  "Mats": 6,
+  "Mats_prime": 6,
+  "IsoS": "NA",
+  "IsoS_prime": "NA",
+  "AniS": "NA",
+  "AniS_prime": "NA"
+ },
+ "rmse_eval": {
+  "Mat": 0.28544432,
+  "Mat_prime": 0.19312042,
+  "Mats": 0.16203291,
+  "Mats_prime": 0.15076173,
+  "IsoS": 0.16097812,
+  "IsoS_prime": 0.15827797,
+  "AniS": 0.15064744,
+  "AniS_prime": 0.15302332
+ },
+ "raw_rows": 8,
+ "runtime_s": 619.77
+}

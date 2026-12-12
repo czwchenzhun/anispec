@@ -5,8 +5,10 @@
     python reproduce.py --figures      # additionally redraw the manuscript figures
     python reproduce.py --list         # print the full reproduction command sequence
 
-The contract manuscript for numerical verification is manuscript/manuscript.tex.
-The numerical layer runs no fits: it recomputes every aggregate in the five
+The numerical contract for table verification is manuscript/tables_contract.tex,
+which holds only the six printed tables; the full submission manuscript is
+provided separately through the editorial system.
+The numerical layer runs no fits: it recomputes every aggregate in the six
 printed tables from the bundled per-field raw long tables and checks that all
 referenced figures exist. `--list` prints the complete, dependency-ordered
 command sequence: six group notebooks, four-window spatialization and the
@@ -102,7 +104,8 @@ def run(steps, tag):
         with io.open(fn, 'w', encoding='utf-8') as fh:
             fh.write('$ ' + ' '.join(['python'] + cmd) + '\n\n' + txt)
         rows.append(dict(step=name, cmd=' '.join(cmd), returncode=p.returncode,
-                         seconds=round(time.time() - t0, 1), log=os.path.relpath(fn, ROOT),
+                         seconds=round(time.time() - t0, 1),
+                         log=os.path.relpath(fn, ROOT).replace(os.sep, '/'),
                          tail=txt.strip().splitlines()[-1] if txt.strip() else ''))
         print('[%s] %-24s rc=%d  %.1fs' %
               ('OK' if p.returncode == 0 else 'FAIL', name, p.returncode,

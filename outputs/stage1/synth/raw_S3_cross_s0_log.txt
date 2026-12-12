@@ -1,0 +1,22 @@
+group=synth task=S3_cross_s0 kind=synth key=S3_cross seed=0 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   13.8s steps=1200  rel=0.00095728  L10=0.029868 L07=0.079619
+      Mat         r=1   13.6s steps=1200  rel=0.00102742  L10=0.029868 L07=0.079760
+    Mat         selected r=0 by loss_wls=0.029868
+    Mat           27.3s  K=None steps=1200   rel=0.00095728
+      Mat_prime   r=0   13.7s steps=1200  rel=0.0011522   L10=0.044568 L07=0.050587
+      Mat_prime   r=1   13.6s steps=1200  rel=0.0013212   L10=0.044569 L07=0.050588
+    Mat_prime   selected r=0 by loss_joint=0.050587
+    Mat_prime     27.2s  K=None steps=1200   rel=0.0011522
+      AniS        r=0   37.7s steps=1600  rel=0.00110915  L10=0.021814 L07=0.020304
+      AniS        r=1   37.9s steps=1600  rel=0.00101911  L10=0.021817 L07=0.020307
+    AniS        selected r=0 by loss_wls=0.021814
+    AniS          76.1s  K=None steps=1600   rel=0.00110915
+      AniS_prime  r=0   37.5s steps=1600  rel=0.00074416  L10=0.022562 L07=0.019269
+      AniS_prime  r=1   37.7s steps=1600  rel=0.00064349  L10=0.022561 L07=0.019269
+    AniS_prime  selected r=1 by loss_joint=0.019269
+    AniS_prime    75.7s  K=None steps=1600   rel=0.00064349
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      23.7s  K=None steps=800    rel=2.422e-05
+    Mats          43.4s  K=4    steps=       rel=
+    Mats_prime    85.8s  K=4    steps=800    rel=0.00011692
+DONE 6.3 min

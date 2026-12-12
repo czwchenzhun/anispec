@@ -1,0 +1,65 @@
+{
+ "ok": true,
+ "tables": [
+  {
+   "table": "dem_correlations",
+   "checks": 12,
+   "failed": 0
+  },
+  {
+   "table": "figures",
+   "checks": 7,
+   "failed": 0
+  },
+  {
+   "table": "spatial_npz",
+   "checks": 8,
+   "failed": 0
+  },
+  {
+   "table": "tab:A:alpha",
+   "checks": 70,
+   "failed": 0
+  },
+  {
+   "table": "tab:A:synth",
+   "checks": 76,
+   "failed": 0
+  },
+  {
+   "table": "tab:A:tensor",
+   "checks": 40,
+   "failed": 0
+  },
+  {
+   "table": "tab:dem_morph",
+   "checks": 160,
+   "failed": 0
+  },
+  {
+   "table": "tab:sparse_map",
+   "checks": 64,
+   "failed": 0
+  },
+  {
+   "table": "tab:sparse_n",
+   "checks": 126,
+   "failed": 0
+  }
+ ],
+ "failures": [],
+ "win_counts": {
+  "45_tasks": {
+   "Mats": 4,
+   "AniS": 17,
+   "Mat": 4,
+   "IsoS": 20
+  },
+  "135_case_split_records": {
+   "Mats": 12,
+   "AniS": 51,
+   "Mat": 12,
+   "IsoS": 60
+  }
+ }
+}

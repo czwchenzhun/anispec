@@ -1,0 +1,38 @@
+name: verify-results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fresh checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install pinned numerical environment
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Verify bundled DEM and recompute every printed table
+        run: python reproduce.py
+
+      - name: Upload verification reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-reports
+          path: |
+            outputs/stage3/verify_results.md
+            outputs/stage3/verify_results.json
+            outputs/stage3/reproduce_report.md
+            outputs/stage3/reproduce_report.json
+            outputs/stage3/reproduce_logs/

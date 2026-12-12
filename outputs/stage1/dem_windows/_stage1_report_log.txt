@@ -1,0 +1,5 @@
+group=dem_windows tasks=24 rows=576 (expect 576) cols=34
+non-finite=0 inconsistent=0 []
+max recompute diff = 2.43e-06
+wrote raw_all.csv (576) | mats_all.csv (240)
+summary done

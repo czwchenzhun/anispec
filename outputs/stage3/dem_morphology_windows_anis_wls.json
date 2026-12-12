@@ -1,0 +1,914 @@
+[
+ {
+  "case": "M1_ridge",
+  "kind": "dem",
+  "label": "Parallel ridges on the northern foothills of the Qilian Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12111910859716303,
+  "shape": [
+   130,
+   128
+  ],
+  "secs": 187.7558126449585,
+  "solver": {
+   "nfev": 2000,
+   "njev": 2000,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2000,
+   "chunks": 5
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0862860679626465,
+   "nugget": 0.0003371915954630822,
+   "w_top": [
+    0.4123,
+    0.2203,
+    0.1286,
+    0.1251,
+    0.1208
+   ]
+  },
+  "loss_joint": 0.04269558563828468,
+  "loss_wls": 0.010534785687923431,
+  "loss_var": 0.010534785687923431,
+  "loss_loocv": 0.11773744225502014,
+  "eps_gamma": 0.10944461435403223,
+  "loocv_rmse": 0.34312888979911804,
+  "rmse_eval": 0.1608309874888821,
+  "rmse_eval_std": 0.0031742782568432424,
+  "rmse_eval_splits": [
+   0.15738397893499265,
+   0.16504500631102856,
+   0.16006397722062513
+  ],
+  "rmse_const": 1.005005523516042,
+  "tau2": 0.05033719167113304,
+  "n_eval": 3117,
+  "n_cond": 4160
+ },
+ {
+  "case": "M1_ridge",
+  "kind": "dem",
+  "label": "Parallel ridges on the northern foothills of the Qilian Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12111910859716303,
+  "shape": [
+   130,
+   128
+  ],
+  "secs": 183.93999099731445,
+  "solver": {
+   "nfev": 2000,
+   "njev": 2000,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2000,
+   "chunks": 5
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0862115621566772,
+   "nugget": 0.00042040087282657623,
+   "w_top": [
+    0.4277,
+    0.2183,
+    0.1258,
+    0.1202,
+    0.1167
+   ]
+  },
+  "loss_joint": 0.04296714812517166,
+  "loss_wls": 0.010535599663853645,
+  "loss_var": 0.010535599663853645,
+  "loss_loocv": 0.11864075064659119,
+  "eps_gamma": 0.10944883999904728,
+  "loocv_rmse": 0.3444426655769348,
+  "rmse_eval": 0.16137850018949398,
+  "rmse_eval_std": 0.003128616855810116,
+  "rmse_eval_splits": [
+   0.15811209176147745,
+   0.1655963314813852,
+   0.16042707732561937
+  ],
+  "rmse_const": 1.005005523516042,
+  "tau2": 0.050420403480529785,
+  "n_eval": 3117,
+  "n_cond": 4160
+ },
+ {
+  "case": "M2_stripe",
+  "kind": "dem",
+  "label": "Linear footslope belt on the northern foothills of the Qinling Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12799859153478724,
+  "shape": [
+   123,
+   128
+  ],
+  "secs": 220.17141580581665,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.181480884552002,
+   "nugget": 0.0003939933085348457,
+   "w_top": [
+    0.2891,
+    0.2795,
+    0.2043,
+    0.1577,
+    0.1141
+   ]
+  },
+  "loss_joint": 0.027996405959129333,
+  "loss_wls": 0.0038117514923214912,
+  "loss_var": 0.0038117514923214912,
+  "loss_loocv": 0.08442725986242294,
+  "eps_gamma": 0.07239065589223122,
+  "loocv_rmse": 0.290563702583313,
+  "rmse_eval": 0.16095306149019525,
+  "rmse_eval_std": 0.0011794803955777256,
+  "rmse_eval_splits": [
+   0.16197646495232051,
+   0.16158208103122798,
+   0.1593006384870373
+  ],
+  "rmse_const": 0.998945420600634,
+  "tau2": 0.05039399489760399,
+  "n_eval": 2968,
+  "n_cond": 3936
+ },
+ {
+  "case": "M2_stripe",
+  "kind": "dem",
+  "label": "Linear footslope belt on the northern foothills of the Qinling Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12799859153478724,
+  "shape": [
+   123,
+   128
+  ],
+  "secs": 214.96297478675842,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.1815968751907349,
+   "nugget": 0.0003354029031470418,
+   "w_top": [
+    0.2898,
+    0.2708,
+    0.2064,
+    0.1577,
+    0.1103
+   ]
+  },
+  "loss_joint": 0.02823658660054207,
+  "loss_wls": 0.0038127880543470383,
+  "loss_var": 0.0038127880543470383,
+  "loss_loocv": 0.08522544801235199,
+  "eps_gamma": 0.0724005089370001,
+  "loocv_rmse": 0.29193398356437683,
+  "rmse_eval": 0.16127855259731586,
+  "rmse_eval_std": 0.0013789733769623027,
+  "rmse_eval_splits": [
+   0.16232690382808998,
+   0.1621784806067599,
+   0.15933027335709773
+  ],
+  "rmse_const": 0.998945420600634,
+  "tau2": 0.05033540353178978,
+  "n_eval": 2968,
+  "n_cond": 3936
+ },
+ {
+  "case": "M3_rotate",
+  "kind": "dem",
+  "label": "Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.13236192843639608,
+  "shape": [
+   119,
+   128
+  ],
+  "secs": 186.2551393508911,
+  "solver": {
+   "nfev": 2000,
+   "njev": 2000,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2000,
+   "chunks": 5
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.1342713832855225,
+   "nugget": 7.785178604535758e-05,
+   "w_top": [
+    0.4624,
+    0.1992,
+    0.1889,
+    0.1107,
+    0.0936
+   ]
+  },
+  "loss_joint": 0.031622305512428284,
+  "loss_wls": 0.006420586723834276,
+  "loss_var": 0.006420586723834276,
+  "loss_loocv": 0.09042631089687347,
+  "eps_gamma": 0.07064335016714933,
+  "loocv_rmse": 0.30070966482162476,
+  "rmse_eval": 0.1684954913584736,
+  "rmse_eval_std": 0.0017477662069068287,
+  "rmse_eval_splits": [
+   0.16663395874031364,
+   0.17083446656706144,
+   0.16801804876804577
+  ],
+  "rmse_const": 1.003551775451445,
+  "tau2": 0.05007785186171532,
+  "n_eval": 2894,
+  "n_cond": 3808
+ },
+ {
+  "case": "M3_rotate",
+  "kind": "dem",
+  "label": "Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.13236192843639608,
+  "shape": [
+   119,
+   128
+  ],
+  "secs": 214.89039778709412,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.1319869756698608,
+   "nugget": 3.7339123082347214e-05,
+   "w_top": [
+    0.4759,
+    0.199,
+    0.1896,
+    0.109,
+    0.0958
+   ]
+  },
+  "loss_joint": 0.03157014399766922,
+  "loss_wls": 0.006415832322090864,
+  "loss_var": 0.006415832322090864,
+  "loss_loocv": 0.09026353806257248,
+  "eps_gamma": 0.07061715572335617,
+  "loocv_rmse": 0.30043891072273254,
+  "rmse_eval": 0.1684830782451564,
+  "rmse_eval_std": 0.001784906009246092,
+  "rmse_eval_splits": [
+   0.16656531623069562,
+   0.17086339368094222,
+   0.16802052482383134
+  ],
+  "rmse_const": 1.003551775451445,
+  "tau2": 0.05003733932971954,
+  "n_eval": 2894,
+  "n_cond": 3808
+ },
+ {
+  "case": "M4_grid",
+  "kind": "dem",
+  "label": "Dense fine gullies on the Loess Plateau, with weak directional energy",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12439908552394917,
+  "shape": [
+   126,
+   128
+  ],
+  "secs": 219.58969616889954,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0931793451309204,
+   "nugget": 0.005277738906443119,
+   "w_top": [
+    0.3689,
+    0.1441,
+    0.096,
+    0.0573,
+    0.0558
+   ]
+  },
+  "loss_joint": 0.12395923584699631,
+  "loss_wls": 0.0025322549045085907,
+  "loss_var": 0.0025322549045085907,
+  "loss_loocv": 0.4072888493537903,
+  "eps_gamma": 0.04975339255914321,
+  "loocv_rmse": 0.6381918787956238,
+  "rmse_eval": 0.3346052294221997,
+  "rmse_eval_std": 0.004762989087161907,
+  "rmse_eval_splits": [
+   0.3295256299251102,
+   0.34097613205092286,
+   0.33331392629056616
+  ],
+  "rmse_const": 0.995007178044275,
+  "tau2": 0.055277738720178604,
+  "n_eval": 2991,
+  "n_cond": 4032
+ },
+ {
+  "case": "M4_grid",
+  "kind": "dem",
+  "label": "Dense fine gullies on the Loess Plateau, with weak directional energy",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12439908552394917,
+  "shape": [
+   126,
+   128
+  ],
+  "secs": 217.58393955230713,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0930874347686768,
+   "nugget": 0.004626805428415537,
+   "w_top": [
+    0.3687,
+    0.1428,
+    0.1,
+    0.0782,
+    0.0382
+   ]
+  },
+  "loss_joint": 0.1236250028014183,
+  "loss_wls": 0.002532790880650282,
+  "loss_var": 0.002532790880650282,
+  "loss_loocv": 0.4061734676361084,
+  "eps_gamma": 0.04975866001070223,
+  "loocv_rmse": 0.637317419052124,
+  "rmse_eval": 0.33330742550455517,
+  "rmse_eval_std": 0.0047419961949122435,
+  "rmse_eval_splits": [
+   0.3282740582820252,
+   0.3396619083121323,
+   0.33198630991950795
+  ],
+  "rmse_const": 0.995007178044275,
+  "tau2": 0.05462680757045746,
+  "n_eval": 2991,
+  "n_cond": 4032
+ },
+ {
+  "case": "M5_hole",
+  "kind": "dem",
+  "label": "Banded mountains and supra-basement structure in the Nanling Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.1110579912586742,
+  "shape": [
+   141,
+   128
+  ],
+  "secs": 149.0418725013733,
+  "solver": {
+   "nfev": 1600,
+   "njev": 1600,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 1600,
+   "chunks": 4
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.120512843132019,
+   "nugget": 1.7164446035167202e-05,
+   "w_top": [
+    0.8655,
+    0.2547,
+    0.0002,
+    0.0001,
+    0.0
+   ]
+  },
+  "loss_joint": 0.047850847244262695,
+  "loss_wls": 0.02797883003950119,
+  "loss_var": 0.02797883003950119,
+  "loss_loocv": 0.09421888738870621,
+  "eps_gamma": 0.12851080136285137,
+  "loocv_rmse": 0.30695095658302307,
+  "rmse_eval": 0.18614168507715292,
+  "rmse_eval_std": 0.0011461877022654555,
+  "rmse_eval_splits": [
+   0.18680552076918208,
+   0.18709043541756606,
+   0.18452909904471068
+  ],
+  "rmse_const": 0.9973375058210631,
+  "tau2": 0.05001716688275337,
+  "n_eval": 3388,
+  "n_cond": 4512
+ },
+ {
+  "case": "M5_hole",
+  "kind": "dem",
+  "label": "Banded mountains and supra-basement structure in the Nanling Mountains",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.1110579912586742,
+  "shape": [
+   141,
+   128
+  ],
+  "secs": 145.23569011688232,
+  "solver": {
+   "nfev": 1600,
+   "njev": 1600,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 1600,
+   "chunks": 4
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.1205062866210938,
+   "nugget": 1.807230364647694e-05,
+   "w_top": [
+    0.8655,
+    0.2546,
+    0.0002,
+    0.0001,
+    0.0
+   ]
+  },
+  "loss_joint": 0.04782980680465698,
+  "loss_wls": 0.027979256585240364,
+  "loss_var": 0.027979256585240364,
+  "loss_loocv": 0.09414774924516678,
+  "eps_gamma": 0.12851174038083693,
+  "loocv_rmse": 0.3068350553512573,
+  "rmse_eval": 0.18602296740207339,
+  "rmse_eval_std": 0.0011433451633823257,
+  "rmse_eval_splits": [
+   0.18668608682353113,
+   0.18696853795823545,
+   0.18441427742445365
+  ],
+  "rmse_const": 0.9973375058210631,
+  "tau2": 0.0500180721282959,
+  "n_eval": 3388,
+  "n_cond": 4512
+ },
+ {
+  "case": "M6_isohill",
+  "kind": "dem",
+  "label": "Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11261558214255687,
+  "shape": [
+   140,
+   128
+  ],
+  "secs": 234.99231481552124,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0546897649765015,
+   "nugget": 0.0005701478221453726,
+   "w_top": [
+    0.1108,
+    0.0716,
+    0.07,
+    0.0699,
+    0.0617
+   ]
+  },
+  "loss_joint": 0.04082546755671501,
+  "loss_wls": 0.0012140906183049083,
+  "loss_var": 0.0012140906183049083,
+  "loss_loocv": 0.13325200974941254,
+  "eps_gamma": 0.03289198816375571,
+  "loocv_rmse": 0.3650369942188263,
+  "rmse_eval": 0.16941338206997084,
+  "rmse_eval_std": 0.00082915585142279,
+  "rmse_eval_splits": [
+   0.1684878727693193,
+   0.16925257955392883,
+   0.1704996938866644
+  ],
+  "rmse_const": 0.9991864253006503,
+  "tau2": 0.05057014897465706,
+  "n_eval": 3367,
+  "n_cond": 4480
+ },
+ {
+  "case": "M6_isohill",
+  "kind": "dem",
+  "label": "Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11261558214255687,
+  "shape": [
+   140,
+   128
+  ],
+  "secs": 207.66827774047852,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0534064769744873,
+   "nugget": 0.00043945666402578354,
+   "w_top": [
+    0.1316,
+    0.0882,
+    0.074,
+    0.0636,
+    0.062
+   ]
+  },
+  "loss_joint": 0.040623825043439865,
+  "loss_wls": 0.001203616731800139,
+  "loss_var": 0.001203616731800139,
+  "loss_loocv": 0.13260431587696075,
+  "eps_gamma": 0.032749804665901126,
+  "loocv_rmse": 0.3641487658023834,
+  "rmse_eval": 0.16859573327782487,
+  "rmse_eval_std": 0.0007726676873986083,
+  "rmse_eval_splits": [
+   0.16781843279766737,
+   0.16831926998971086,
+   0.16964949704609641
+  ],
+  "rmse_const": 0.9991864253006503,
+  "tau2": 0.05043945834040642,
+  "n_eval": 3367,
+  "n_cond": 4480
+ },
+ {
+  "case": "M7_gully",
+  "kind": "dem",
+  "label": "Disordered gullies on the Loess Plateau, with weak directional energy",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12226757988071249,
+  "shape": [
+   129,
+   128
+  ],
+  "secs": 208.61324667930603,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.059033989906311,
+   "nugget": 0.017462288960814476,
+   "w_top": [
+    0.1848,
+    0.1399,
+    0.1251,
+    0.0722,
+    0.0303
+   ]
+  },
+  "loss_joint": 0.1335841864347458,
+  "loss_wls": 0.0011660282034426928,
+  "loss_var": 0.0011660282034426928,
+  "loss_loocv": 0.4425598680973053,
+  "eps_gamma": 0.032435465786322504,
+  "loocv_rmse": 0.6652517318725586,
+  "rmse_eval": 0.4597190740175414,
+  "rmse_eval_std": 0.00392994004747744,
+  "rmse_eval_splits": [
+   0.45565478408019217,
+   0.458468262446141,
+   0.4650341755262911
+  ],
+  "rmse_const": 1.002660994717055,
+  "tau2": 0.06746228784322739,
+  "n_eval": 3167,
+  "n_cond": 4128
+ },
+ {
+  "case": "M7_gully",
+  "kind": "dem",
+  "label": "Disordered gullies on the Loess Plateau, with weak directional energy",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12226757988071249,
+  "shape": [
+   129,
+   128
+  ],
+  "secs": 196.84862303733826,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 1.0559494495391846,
+   "nugget": 0.01444206852465868,
+   "w_top": [
+    0.1951,
+    0.1463,
+    0.1288,
+    0.062,
+    0.0363
+   ]
+  },
+  "loss_joint": 0.13345400989055634,
+  "loss_wls": 0.001160306972451508,
+  "loss_var": 0.001160306972451508,
+  "loss_loocv": 0.44213929772377014,
+  "eps_gamma": 0.032355795454187604,
+  "loocv_rmse": 0.6649355888366699,
+  "rmse_eval": 0.4583026911026445,
+  "rmse_eval_std": 0.004080218193005007,
+  "rmse_eval_splits": [
+   0.4540342247694257,
+   0.45707427395656514,
+   0.4637995745819428
+  ],
+  "rmse_const": 1.002660994717055,
+  "tau2": 0.06444206833839417,
+  "n_eval": 3167,
+  "n_cond": 4128
+ },
+ {
+  "case": "M8_plain",
+  "kind": "dem",
+  "label": "Homogeneous microrelief in the Hexi Corridor, gentle but rough",
+  "model": "AniS",
+  "K": 0,
+  "restart": 0,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11769156669351968,
+  "shape": [
+   134,
+   128
+  ],
+  "secs": 228.12727546691895,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 0.9081678986549377,
+   "nugget": 0.009850081987679005,
+   "w_top": [
+    0.1355,
+    0.092,
+    0.0736,
+    0.0595,
+    0.0556
+   ]
+  },
+  "loss_joint": 0.23842477798461914,
+  "loss_wls": 0.000839119718875736,
+  "loss_var": 0.000839119718875736,
+  "loss_loocv": 0.7927912473678589,
+  "eps_gamma": 0.027379015057850904,
+  "loocv_rmse": 0.8903882503509521,
+  "rmse_eval": 0.44594665986402354,
+  "rmse_eval_std": 0.010507657359692443,
+  "rmse_eval_splits": [
+   0.45662967574567065,
+   0.44955060739161545,
+   0.43165969645478447
+  ],
+  "rmse_const": 1.0018686484005463,
+  "tau2": 0.05985008180141449,
+  "n_eval": 3252,
+  "n_cond": 4288
+ },
+ {
+  "case": "M8_plain",
+  "kind": "dem",
+  "label": "Homogeneous microrelief in the Hexi Corridor, gentle but rough",
+  "model": "AniS",
+  "K": 0,
+  "restart": 1,
+  "calib": "wls_adam",
+  "nus": [],
+  "n_params": 122,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11769156669351968,
+  "shape": [
+   134,
+   128
+  ],
+  "secs": 245.06450510025024,
+  "solver": {
+   "nfev": 2400,
+   "njev": 2400,
+   "cost": NaN,
+   "optimality": NaN,
+   "status": 0,
+   "steps": 2400,
+   "chunks": 6
+  },
+  "params": {
+   "n_basis": 121,
+   "var_total": 0.9084639549255371,
+   "nugget": 0.009652724489569664,
+   "w_top": [
+    0.1447,
+    0.1378,
+    0.0927,
+    0.0573,
+    0.0495
+   ]
+  },
+  "loss_joint": 0.238824263215065,
+  "loss_wls": 0.0008382030646316707,
+  "loss_var": 0.0008382030646316707,
+  "loss_loocv": 0.7941250205039978,
+  "eps_gamma": 0.02736404972008162,
+  "loocv_rmse": 0.8911369442939758,
+  "rmse_eval": 0.44595532740766486,
+  "rmse_eval_std": 0.010618904355220945,
+  "rmse_eval_splits": [
+   0.4568386181230679,
+   0.4494751095010457,
+   0.431552254598881
+  ],
+  "rmse_const": 1.0018686484005463,
+  "tau2": 0.059652723371982574,
+  "n_eval": 3252,
+  "n_cond": 4288
+ }
+]

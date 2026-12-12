@@ -1,0 +1,22 @@
+group=synth_hole task=S5_ring_s3 kind=synth key=S5_ring seed=3 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   13.6s steps=1200  rel=0.00111717  L10=0.021108 L07=0.038443
+      Mat         r=1   18.0s steps=1600  rel=0.00040189  L10=0.021107 L07=0.038442
+    Mat         selected r=1 by loss_wls=0.021107
+    Mat           31.6s  K=None steps=1600   rel=0.00040189
+      Mat_prime   r=0   13.6s steps=1200  rel=0.00132258  L10=0.023902 L07=0.033871
+      Mat_prime   r=1   17.9s steps=1600  rel=0.00022017  L10=0.023902 L07=0.033867
+    Mat_prime   selected r=1 by loss_joint=0.033867
+    Mat_prime     31.5s  K=None steps=1600   rel=0.00022017
+      AniS        r=0   47.1s steps=2000  rel=0.00051372  L10=0.009507 L07=0.017057
+      AniS        r=1   47.1s steps=2000  rel=0.00051438  L10=0.009508 L07=0.017053
+    AniS        selected r=0 by loss_wls=0.009507
+    AniS          94.6s  K=None steps=2000   rel=0.00051372
+      AniS_prime  r=0   37.4s steps=1600  rel=0.00163965  L10=0.011008 L07=0.016318
+      AniS_prime  r=1   38.2s steps=1600  rel=0.00179628  L10=0.011005 L07=0.016320
+    AniS_prime  selected r=0 by loss_joint=0.016318
+    AniS_prime    76.1s  K=None steps=1600   rel=0.00163965
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      23.8s  K=None steps=800    rel=0.00165741
+    Mats          44.4s  K=4    steps=       rel=
+    Mats_prime    95.3s  K=4    steps=800    rel=0.0018595
+DONE 6.9 min

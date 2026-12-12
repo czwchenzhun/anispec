@@ -1,0 +1,22 @@
+group=synth task=S1_ellipse_s4 kind=synth key=S1_ellipse seed=4 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   21.7s steps=1600  rel=0.00159593  L10=0.006701 L07=0.008495
+      Mat         r=1   21.6s steps=1600  rel=0.00082712  L10=0.006700 L07=0.008494
+    Mat         selected r=1 by loss_wls=0.006700
+    Mat           43.3s  K=None steps=1600   rel=0.00082712
+      Mat_prime   r=0   21.9s steps=1600  rel=0.0009636   L10=0.006833 L07=0.008383
+      Mat_prime   r=1   21.7s steps=1600  rel=0.00042323  L10=0.006833 L07=0.008383
+    Mat_prime   selected r=1 by loss_joint=0.008383
+    Mat_prime     43.6s  K=None steps=1600   rel=0.00042323
+      AniS        r=0   48.4s steps=2000  rel=0.00082094  L10=0.004467 L07=0.005253
+      AniS        r=1   48.4s steps=2000  rel=0.00095924  L10=0.004466 L07=0.005251
+    AniS        selected r=1 by loss_wls=0.004466
+    AniS          97.2s  K=None steps=2000   rel=0.00095924
+      AniS_prime  r=0   48.2s steps=2000  rel=0.00032997  L10=0.004502 L07=0.005231
+      AniS_prime  r=1   48.1s steps=2000  rel=0.00034792  L10=0.004499 L07=0.005230
+    AniS_prime  selected r=1 by loss_joint=0.005230
+    AniS_prime    96.8s  K=None steps=2000   rel=0.00034792
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      24.9s  K=None steps=800    rel=0.00126037
+    Mats          45.8s  K=4    steps=       rel=
+    Mats_prime   104.3s  K=4    steps=800    rel=4.301e-05
+DONE 7.9 min

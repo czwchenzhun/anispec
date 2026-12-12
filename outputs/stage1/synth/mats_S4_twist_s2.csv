@@ -1,0 +1,11 @@
+task,model,K,loss_wls,loss_joint,steps,rel,selected
+S4_twist_s2,Mats,2,0.03229396,,,,0
+S4_twist_s2,Mats,3,0.03165207,,,,0
+S4_twist_s2,Mats,4,0.0303366,,,,0
+S4_twist_s2,Mats,5,0.03014121,,,,0
+S4_twist_s2,Mats,6,0.02914528,,,,1
+S4_twist_s2,Mats_prime,2,0.03229396,0.06604119,800,0.00030508,0
+S4_twist_s2,Mats_prime,3,0.03165207,0.06426686,800,0.00138925,0
+S4_twist_s2,Mats_prime,4,0.0303366,0.05239938,1600,1.706e-05,1
+S4_twist_s2,Mats_prime,5,0.03014121,0.05250406,1200,0.00035613,0
+S4_twist_s2,Mats_prime,6,0.02914528,0.05252247,800,0.00163942,0

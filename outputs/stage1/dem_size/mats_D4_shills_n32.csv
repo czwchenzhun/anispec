@@ -1,0 +1,11 @@
+site,n,model,K,loss_wls,loss_joint,steps,rel,selected
+D4_shills,32,Mats,2,1.08874917,,,,0
+D4_shills,32,Mats,3,1.07364511,,,,0
+D4_shills,32,Mats,4,1.0673182,,,,1
+D4_shills,32,Mats,5,1.06954575,,,,0
+D4_shills,32,Mats,6,1.06954932,,,,0
+D4_shills,32,Mats_prime,2,1.08874917,0.58533728,1200,0.00024199,0
+D4_shills,32,Mats_prime,3,1.07364511,0.58533466,1200,0.00013348,0
+D4_shills,32,Mats_prime,4,1.0673182,0.57873076,800,0.00075714,1
+D4_shills,32,Mats_prime,5,1.06954575,0.58180636,800,5.757e-05,0
+D4_shills,32,Mats_prime,6,1.06954932,0.58181638,800,5.747e-05,0

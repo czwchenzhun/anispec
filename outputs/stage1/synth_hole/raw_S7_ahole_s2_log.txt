@@ -1,0 +1,22 @@
+group=synth_hole task=S7_ahole_s2 kind=synth key=S7_ahole seed=2 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   13.4s steps=1200  rel=0.00108051  L10=0.016788 L07=0.116092
+      Mat         r=1   17.8s steps=1600  rel=0.00066424  L10=0.016786 L07=0.116070
+    Mat         selected r=1 by loss_wls=0.016786
+    Mat           31.2s  K=None steps=1600   rel=0.00066424
+      Mat_prime   r=0   13.4s steps=1200  rel=0.00054658  L10=0.023472 L07=0.103187
+      Mat_prime   r=1   13.4s steps=1200  rel=0.00091569  L10=0.023471 L07=0.103191
+    Mat_prime   selected r=0 by loss_joint=0.103187
+    Mat_prime     26.9s  K=None steps=1200   rel=0.00054658
+      AniS        r=0   46.7s steps=2000  rel=0.00132999  L10=0.010259 L07=0.107523
+      AniS        r=1   46.9s steps=2000  rel=0.00124289  L10=0.010254 L07=0.107588
+    AniS        selected r=1 by loss_wls=0.010254
+    AniS          94.1s  K=None steps=2000   rel=0.00124289
+      AniS_prime  r=0   37.5s steps=1600  rel=0.00035588  L10=0.019095 L07=0.066908
+      AniS_prime  r=1   38.0s steps=1600  rel=0.00035932  L10=0.019094 L07=0.066909
+    AniS_prime  selected r=0 by loss_joint=0.066908
+    AniS_prime    75.9s  K=None steps=1600   rel=0.00035588
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      24.5s  K=None steps=800    rel=0.00155009
+    Mats          46.6s  K=6    steps=       rel=
+    Mats_prime   102.0s  K=4    steps=1200   rel=0.00124592
+DONE 7.0 min

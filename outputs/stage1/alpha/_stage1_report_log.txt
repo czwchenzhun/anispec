@@ -1,0 +1,2 @@
+cases=2 rows=14 non-finite=0
+wrote raw_alpha.csv | stage1_summary.md

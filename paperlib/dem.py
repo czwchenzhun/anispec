@@ -45,8 +45,9 @@ def tile_dir():
     if override:
         return override
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    # The directory name below is Chinese; it is an actual on-disk directory name.
-    return os.path.join(here, 'data', 'DEM瓦片数据')
+    # Optional local directory for public GLO-30 .tif tiles; override with
+    # PAPERLIB_TILE_DIR. By default the bundled NPZ is used instead.
+    return os.path.join(here, 'data', 'DEM_tiles')
 
 
 _NAME = re.compile(r'_N(\d+)_00_E(\d+)_00_')

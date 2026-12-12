@@ -1,0 +1,22 @@
+group=dem_windows task=D1_loess_w3 kind=dem key=(108.0, 35.35) seed=0 grid=(125, 128) n_loocv=600 floor=0.020000
+      Mat         r=0   34.1s steps=2000  rel=0.00058254  L10=0.004508 L07=0.227615
+      Mat         r=1   19.7s steps=1200  rel=0.00020379  L10=0.012360 L07=0.224850
+    Mat         selected r=0 by loss_wls=0.004508
+    Mat           53.8s  K=None steps=2000   rel=0.00058254
+      Mat_prime   r=0   40.3s steps=2400  rel=0.00017187  L10=0.006702 L07=0.137046
+      Mat_prime   r=1   40.0s steps=2400  rel=0.00021937  L10=0.006702 L07=0.137046
+    Mat_prime   selected r=1 by loss_joint=0.137046
+    Mat_prime     80.3s  K=None steps=2400   rel=0.00021937
+      AniS        r=0  121.6s steps=4400  rel=0.00190164  L10=0.000804 L07=0.134796
+      AniS        r=1  132.6s steps=4800  rel=0.00186936  L10=0.000804 L07=0.134756
+    AniS        selected r=0 by loss_wls=0.000804
+    AniS         254.7s  K=None steps=4400   rel=0.00190164
+      AniS_prime  r=0   33.5s steps=1200  rel=0.00041962  L10=0.001403 L07=0.124413
+      AniS_prime  r=1   33.1s steps=1200  rel=0.00093768  L10=0.001404 L07=0.124433
+    AniS_prime  selected r=0 by loss_joint=0.124413
+    AniS_prime    67.0s  K=None steps=1200   rel=0.00041962
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      36.9s  K=None steps=800    rel=0.00030067
+    Mats          51.1s  K=4    steps=       rel=
+    Mats_prime   126.5s  K=5    steps=800    rel=0.00066005
+DONE 11.9 min

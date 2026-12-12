@@ -1,0 +1,22 @@
+group=dem_windows task=D2_qilian_w9 kind=dem key=(97.0, 38.85) seed=0 grid=(131, 128) n_loocv=600 floor=0.020000
+      Mat         r=0   20.6s steps=1200  rel=1.19e-06    L10=0.010950 L07=0.067818
+      Mat         r=1   20.0s steps=1200  rel=6.38e-06    L10=0.010950 L07=0.067815
+    Mat         selected r=1 by loss_wls=0.010950
+    Mat           40.7s  K=None steps=1200   rel=6.38e-06
+      Mat_prime   r=0   34.2s steps=2000  rel=0.00018589  L10=0.011199 L07=0.031617
+      Mat_prime   r=1   34.6s steps=2000  rel=0.0001151   L10=0.011199 L07=0.031617
+    Mat_prime   selected r=1 by loss_joint=0.031617
+    Mat_prime     68.8s  K=None steps=2000   rel=0.0001151
+      AniS        r=0   83.0s steps=2800  rel=0.00129535  L10=0.002401 L07=0.027169
+      AniS        r=1   83.8s steps=2800  rel=0.00154614  L10=0.002403 L07=0.027043
+    AniS        selected r=0 by loss_wls=0.002401
+    AniS         167.3s  K=None steps=2800   rel=0.00129535
+      AniS_prime  r=0   49.6s steps=1600  rel=0.00134709  L10=0.003153 L07=0.021980
+      AniS_prime  r=1   48.0s steps=1600  rel=0.00139109  L10=0.003131 L07=0.021993
+    AniS_prime  selected r=0 by loss_joint=0.021980
+    AniS_prime    98.2s  K=None steps=1600   rel=0.00134709
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      36.5s  K=None steps=800    rel=0.00118434
+    Mats          51.9s  K=4    steps=       rel=
+    Mats_prime   132.3s  K=6    steps=1200   rel=0.00115979
+DONE 10.8 min

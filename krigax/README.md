@@ -22,7 +22,7 @@
 
 - **Source package**: <https://github.com/czwchenzhun/krigax> (this package, a
   general-purpose geostatistics library)
-- **Paper archive**: <https://github.com/czwchenzhun/anispec> (complete archive of
+- **Paper archive**: <https://github.com/czwchenzhun/anispec> (public reproduction archive of
   data, notebooks, experimental scripts, and `krigax` source; the DEM minimal
   native pixel blocks, window manifests, bit-for-bit reconstruction scripts,
   fixed-seed synthetic field generation scripts, as well as raw long-form tables,
@@ -40,7 +40,7 @@ pip install ".[demo]"         # add matplotlib / jupyterlab for running notebook
 pip install ".[all]"          # add optional plotting and development dependencies
 ```
 
-Python ≥ 3.10. Runs on CPU; JAX automatically uses the GPU when one is available.
+Python ≥ 3.11 (SciPy ≥ 1.16 is required; see `pyproject.toml`). Runs on CPU; JAX automatically uses the GPU when one is available.
 
 ### Demos and experimental materials
 

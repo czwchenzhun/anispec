@@ -1,0 +1,372 @@
+[
+ {
+  "case": "M1_ridge",
+  "kind": "dem",
+  "label": "Parallel ridges on the northern foothills of the Qilian Mountains",
+  "model": "Mats",
+  "K": 5,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau"
+  ],
+  "n_params": 21,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12111910859716303,
+  "shape": [
+   130,
+   128
+  ],
+  "secs": 76.54464936256409,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 5
+  },
+  "loss_joint": 0.043027814477682114,
+  "loss_wls": 0.015524731948971748,
+  "loss_var": 0.015524731948971748,
+  "loss_loocv": 0.10720166563987732,
+  "eps_gamma": 0.1328597841831868,
+  "loocv_rmse": 0.32741665840148926,
+  "rmse_eval": 0.14794552411070905,
+  "rmse_eval_std": 0.002974071107690921,
+  "rmse_eval_splits": [
+   0.1452003186794601,
+   0.1520777524867418,
+   0.14655850116592525
+  ],
+  "rmse_const": 1.005005523516042,
+  "tau2": 0.05184707045555115,
+  "n_eval": 3117,
+  "n_cond": 4160
+ },
+ {
+  "case": "M2_stripe",
+  "kind": "dem",
+  "label": "Linear footslope belt on the northern foothills of the Qinling Mountains",
+  "model": "Mats",
+  "K": 6,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau",
+   1.5
+  ],
+  "n_params": 25,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12799859153478724,
+  "shape": [
+   123,
+   128
+  ],
+  "secs": 71.27670168876648,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 6
+  },
+  "loss_joint": 0.03693921118974686,
+  "loss_wls": 0.006593197584152222,
+  "loss_var": 0.006593197584152222,
+  "loss_loocv": 0.10774657130241394,
+  "eps_gamma": 0.09520688798659087,
+  "loocv_rmse": 0.32824772596359253,
+  "rmse_eval": 0.15471597832664638,
+  "rmse_eval_std": 0.0007801897339986497,
+  "rmse_eval_splits": [
+   0.15553190326159652,
+   0.15366478657893737,
+   0.15495124513940528
+  ],
+  "rmse_const": 0.998945420600634,
+  "tau2": 0.050027284771203995,
+  "n_eval": 2968,
+  "n_cond": 3936
+ },
+ {
+  "case": "M3_rotate",
+  "kind": "dem",
+  "label": "Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale",
+  "model": "Mats",
+  "K": 4,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   1.5,
+   2.5,
+   "gau"
+  ],
+  "n_params": 17,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.13236192843639608,
+  "shape": [
+   119,
+   128
+  ],
+  "secs": 51.65528845787048,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 4
+  },
+  "loss_joint": 0.030143730342388153,
+  "loss_wls": 0.004796383436769247,
+  "loss_var": 0.004796383436769247,
+  "loss_loocv": 0.08928753435611725,
+  "eps_gamma": 0.06105776032370484,
+  "loocv_rmse": 0.2988101840019226,
+  "rmse_eval": 0.15981862101920688,
+  "rmse_eval_std": 0.0016662439867518553,
+  "rmse_eval_splits": [
+   0.15896232080501566,
+   0.16214798547309828,
+   0.1583455567795067
+  ],
+  "rmse_const": 1.003551775451445,
+  "tau2": 0.0519062764942646,
+  "n_eval": 2894,
+  "n_cond": 3808
+ },
+ {
+  "case": "M4_grid",
+  "kind": "dem",
+  "label": "Dense fine gullies on the Loess Plateau, with weak directional energy",
+  "model": "Mats",
+  "K": 6,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau",
+   1.5
+  ],
+  "n_params": 25,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12439908552394917,
+  "shape": [
+   126,
+   128
+  ],
+  "secs": 60.660221576690674,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 6
+  },
+  "loss_joint": 0.13778753578662872,
+  "loss_wls": 0.0021039675921201706,
+  "loss_var": 0.0021039675921201706,
+  "loss_loocv": 0.4543825387954712,
+  "eps_gamma": 0.04535116422717793,
+  "loocv_rmse": 0.6740790009498596,
+  "rmse_eval": 0.38301711213914774,
+  "rmse_eval_std": 0.003944412406903923,
+  "rmse_eval_splits": [
+   0.37800491507475564,
+   0.3876435866508297,
+   0.38340283469185776
+  ],
+  "rmse_const": 0.995007178044275,
+  "tau2": 0.05082534998655319,
+  "n_eval": 2991,
+  "n_cond": 4032
+ },
+ {
+  "case": "M5_hole",
+  "kind": "dem",
+  "label": "Banded mountains and supra-basement structure in the Nanling Mountains",
+  "model": "Mats",
+  "K": 4,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   1.5,
+   2.5,
+   "gau"
+  ],
+  "n_params": 17,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.1110579912586742,
+  "shape": [
+   141,
+   128
+  ],
+  "secs": 67.32456135749817,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 4
+  },
+  "loss_joint": 0.01732752099633217,
+  "loss_wls": 0.000941645004786551,
+  "loss_var": 0.000941645004786551,
+  "loss_loocv": 0.055561233311891556,
+  "eps_gamma": 0.023575905849758754,
+  "loocv_rmse": 0.23571430146694183,
+  "rmse_eval": 0.1285591262820104,
+  "rmse_eval_std": 0.0008540818963809635,
+  "rmse_eval_splits": [
+   0.129377233109079,
+   0.12738052121769733,
+   0.12891962451925496
+  ],
+  "rmse_const": 0.9973375058210631,
+  "tau2": 0.05002979189157486,
+  "n_eval": 3388,
+  "n_cond": 4512
+ },
+ {
+  "case": "M6_isohill",
+  "kind": "dem",
+  "label": "Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast",
+  "model": "Mats",
+  "K": 5,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau"
+  ],
+  "n_params": 21,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11261558214255687,
+  "shape": [
+   140,
+   128
+  ],
+  "secs": 70.0263569355011,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 5
+  },
+  "loss_joint": 0.04458222910761833,
+  "loss_wls": 0.0011975563829764724,
+  "loss_var": 0.0011975563829764724,
+  "loss_loocv": 0.14581312239170074,
+  "eps_gamma": 0.03266725067174606,
+  "loocv_rmse": 0.3818548321723938,
+  "rmse_eval": 0.1857489788035728,
+  "rmse_eval_std": 0.0007872313719078181,
+  "rmse_eval_splits": [
+   0.18589820810437868,
+   0.1847189072932282,
+   0.18662982101311149
+  ],
+  "rmse_const": 0.9991864253006503,
+  "tau2": 0.05000999942421913,
+  "n_eval": 3367,
+  "n_cond": 4480
+ },
+ {
+  "case": "M7_gully",
+  "kind": "dem",
+  "label": "Disordered gullies on the Loess Plateau, with weak directional energy",
+  "model": "Mats",
+  "K": 6,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau",
+   1.5
+  ],
+  "n_params": 25,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.12226757988071249,
+  "shape": [
+   129,
+   128
+  ],
+  "secs": 58.86024284362793,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 6
+  },
+  "loss_joint": 0.13269370794296265,
+  "loss_wls": 0.0012357447994872928,
+  "loss_var": 0.0012357447994872928,
+  "loss_loocv": 0.4394289255142212,
+  "eps_gamma": 0.03339104026462732,
+  "loocv_rmse": 0.6628943681716919,
+  "rmse_eval": 0.47812394344719733,
+  "rmse_eval_std": 0.005131063450206158,
+  "rmse_eval_splits": [
+   0.471773215232092,
+   0.47825909266950567,
+   0.4843395224399943
+  ],
+  "rmse_const": 1.002660994717055,
+  "tau2": 0.061885204166173935,
+  "n_eval": 3167,
+  "n_cond": 4128
+ },
+ {
+  "case": "M8_plain",
+  "kind": "dem",
+  "label": "Homogeneous microrelief in the Hexi Corridor, gentle but rough",
+  "model": "Mats",
+  "K": 6,
+  "restart": 0,
+  "calib": "wls_ls",
+  "nus": [
+   0.5,
+   0.5,
+   1.5,
+   2.5,
+   "gau",
+   1.5
+  ],
+  "n_params": 25,
+  "n_splits": 3,
+  "delta": 0.05,
+  "cell_km": 0.11769156669351968,
+  "shape": [
+   134,
+   128
+  ],
+  "secs": 95.86882281303406,
+  "solver": {
+   "solver": "memetic-PSO+bestWLS",
+   "K": 6
+  },
+  "loss_joint": 0.24179893732070923,
+  "loss_wls": 0.0009360737749375403,
+  "loss_var": 0.0009360737749375403,
+  "loss_loocv": 0.8038122653961182,
+  "eps_gamma": 0.028917499023609718,
+  "loocv_rmse": 0.8965557813644409,
+  "rmse_eval": 0.4575536643639815,
+  "rmse_eval_std": 0.008964793960097894,
+  "rmse_eval_splits": [
+   0.46394055705257187,
+   0.463844784296477,
+   0.4448756517428957
+  ],
+  "rmse_const": 1.0018686484005463,
+  "tau2": 0.05000999942421913,
+  "n_eval": 3252,
+  "n_cond": 4288
+ }
+]

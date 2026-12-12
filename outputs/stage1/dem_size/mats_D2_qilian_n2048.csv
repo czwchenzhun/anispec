@@ -1,0 +1,11 @@
+site,n,model,K,loss_wls,loss_joint,steps,rel,selected
+D2_qilian,2048,Mats,2,0.00661483,,,,0
+D2_qilian,2048,Mats,3,0.00514432,,,,0
+D2_qilian,2048,Mats,4,0.00489351,,,,1
+D2_qilian,2048,Mats,5,0.00501288,,,,0
+D2_qilian,2048,Mats,6,0.00500074,,,,0
+D2_qilian,2048,Mats_prime,2,0.00661483,0.03598175,800,5.725e-05,0
+D2_qilian,2048,Mats_prime,3,0.00514432,0.03397474,1200,0.00014746,0
+D2_qilian,2048,Mats_prime,4,0.00489351,0.03096273,1600,0.00028741,0
+D2_qilian,2048,Mats_prime,5,0.00501288,0.03036522,800,0.00094885,1
+D2_qilian,2048,Mats_prime,6,0.00500074,0.0313857,1200,0.00103773,0

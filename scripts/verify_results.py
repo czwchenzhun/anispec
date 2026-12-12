@@ -25,7 +25,9 @@ from collections import defaultdict
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-TEX = os.path.join(ROOT, 'manuscript', 'manuscript.tex')
+# Numerical contract: the six printed tables only. The full manuscript text is
+# submitted through the editorial system and is not part of this public repository.
+TEX = os.path.join(ROOT, 'manuscript', 'tables_contract.tex')
 OUT = os.path.join(ROOT, 'outputs')
 sys.path.insert(0, os.path.join(ROOT, 'scripts', 'stage3'))
 from lag_effective import dem_lag_ranges  # noqa: E402

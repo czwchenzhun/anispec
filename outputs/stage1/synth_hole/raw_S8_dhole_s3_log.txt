@@ -1,0 +1,22 @@
+group=synth_hole task=S8_dhole_s3 kind=synth key=S8_dhole seed=3 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   18.3s steps=1600  rel=0.00094645  L10=0.007397 L07=0.121294
+      Mat         r=1   17.8s steps=1600  rel=0.0016543   L10=0.007399 L07=0.121322
+    Mat         selected r=0 by loss_wls=0.007397
+    Mat           36.1s  K=None steps=1600   rel=0.00094645
+      Mat_prime   r=0   13.4s steps=1200  rel=0.00051192  L10=0.010210 L07=0.112838
+      Mat_prime   r=1   13.4s steps=1200  rel=0.00081608  L10=0.010209 L07=0.112842
+    Mat_prime   selected r=0 by loss_joint=0.112838
+    Mat_prime     26.8s  K=None steps=1200   rel=0.00051192
+      AniS        r=0   65.9s steps=2800  rel=0.00142571  L10=0.003787 L07=0.097388
+      AniS        r=1   66.2s steps=2800  rel=0.00119593  L10=0.003787 L07=0.097063
+    AniS        selected r=1 by loss_wls=0.003787
+    AniS         132.5s  K=None steps=2800   rel=0.00119593
+      AniS_prime  r=0   37.5s steps=1600  rel=0.00043582  L10=0.006117 L07=0.072180
+      AniS_prime  r=1   37.8s steps=1600  rel=0.00042705  L10=0.006116 L07=0.072181
+    AniS_prime  selected r=0 by loss_joint=0.072180
+    AniS_prime    75.8s  K=None steps=1600   rel=0.00043582
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      24.2s  K=None steps=800    rel=0.00064723
+    Mats          39.6s  K=4    steps=       rel=
+    Mats_prime    85.8s  K=4    steps=800    rel=0.00023841
+DONE 7.3 min

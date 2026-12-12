@@ -1,0 +1,16 @@
+== sparse: gradient structure-tensor eigenvalue ratio ==
+   window                truth      Mat     Mats     IsoS     AniS
+   D1 Loess Plateau       1.44    44.50     6.77     1.48     1.33
+   D2 Qilian Mts.         1.63    14.55    15.66     1.23     3.19
+   D3 NE Mountains        1.40    49.45    21.05     1.30     5.20
+   D4 SC Hills            1.71    16.52     2.40     1.20     1.66
+   ranges: truth 1.40--1.71, Mat 14.55--49.45, Mats 2.40--21.05
+
+== dense: gradient structure-tensor eigenvalue ratio ==
+   window                truth      Mat     Mats     IsoS     AniS
+   D1 Loess Plateau       1.43     1.96     1.26     1.24     1.61
+   D2 Qilian Mts.         1.63     1.50     1.88     1.91     2.32
+   D3 NE Mountains        1.38     2.33     1.31     1.48     1.69
+   D4 SC Hills            1.72     1.42     2.32     1.84     1.92
+   ranges: truth 1.38--1.72, Mat 1.42--2.33, Mats 1.26--2.32
+

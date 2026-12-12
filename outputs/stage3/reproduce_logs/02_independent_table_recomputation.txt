@@ -1,0 +1,12 @@
+$ python scripts/verify_results.py
+
+Table audit: 563 checks, 0 failures
+  dem_correlations    12 checks, 0 failed
+  figures              7 checks, 0 failed
+  spatial_npz          8 checks, 0 failed
+  tab:A:alpha         70 checks, 0 failed
+  tab:A:synth         76 checks, 0 failed
+  tab:A:tensor        40 checks, 0 failed
+  tab:dem_morph      160 checks, 0 failed
+  tab:sparse_map      64 checks, 0 failed
+  tab:sparse_n       126 checks, 0 failed

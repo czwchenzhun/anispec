@@ -1,0 +1,22 @@
+site=D2_qilian split=0 n=128 grid=(130, 128) cell=0.1209 n_eval=4160 n_pool=12480 n_lags=1522 loocv_n=128 floor=0.020000
+      Mat         r=0    8.1s steps=1200  rel=0.00123558  L10=0.618107 L07=0.576340
+      Mat         r=1    7.9s steps=1200  rel=0.00133715  L10=0.618110 L07=0.576402
+    Mat         selected r=0 by loss_wls=0.618107
+    Mat           16.1s  K=None steps=1200   rel=0.00123558
+      Mat_prime   r=0   13.6s steps=2000  rel=0.00023555  L10=0.633047 L07=0.512797
+      Mat_prime   r=1   14.6s steps=2000  rel=0.00021057  L10=0.633047 L07=0.512796
+    Mat_prime   selected r=1 by loss_joint=0.512796
+    Mat_prime     28.2s  K=None steps=2000   rel=0.00021057
+      AniS        r=0   23.5s steps=1200  rel=0.00018928  L10=0.617406 L07=0.517697
+      AniS        r=1   22.7s steps=1200  rel=0.00029098  L10=0.617421 L07=0.517233
+    AniS        selected r=0 by loss_wls=0.617406
+    AniS          46.7s  K=None steps=1200   rel=0.00018928
+      AniS_prime  r=0   23.0s steps=1200  rel=0.00023732  L10=0.624594 L07=0.490766
+      AniS_prime  r=1   22.4s steps=1200  rel=0.00032733  L10=0.624599 L07=0.490769
+    AniS_prime  selected r=0 by loss_joint=0.490766
+    AniS_prime    45.9s  K=None steps=1200   rel=0.00023732
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      20.8s  K=None steps=2000   rel=0.00028582
+    Mats          46.7s  K=6    steps=       rel=
+    Mats_prime    53.7s  K=5    steps=800    rel=0.00046114
+DONE 4.5 min

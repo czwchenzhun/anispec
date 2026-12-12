@@ -1,0 +1,22 @@
+group=synth task=S6_star3_s1 kind=synth key=S6_star3 seed=1 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   18.4s steps=1600  rel=0.00150227  L10=0.015472 L07=0.104393
+      Mat         r=1   18.6s steps=1600  rel=0.00139772  L10=0.015471 L07=0.105265
+    Mat         selected r=1 by loss_wls=0.015471
+    Mat           36.9s  K=None steps=1600   rel=0.00139772
+      Mat_prime   r=0   13.7s steps=1200  rel=0.00164942  L10=0.018123 L07=0.031191
+      Mat_prime   r=1   18.2s steps=1600  rel=0.0002493   L10=0.018123 L07=0.031186
+    Mat_prime   selected r=1 by loss_joint=0.031186
+    Mat_prime     32.0s  K=None steps=1600   rel=0.0002493
+      AniS        r=0   56.1s steps=2400  rel=0.0014853   L10=0.005022 L07=0.015096
+      AniS        r=1   56.5s steps=2400  rel=0.00142158  L10=0.005025 L07=0.015141
+    AniS        selected r=0 by loss_wls=0.005022
+    AniS         113.1s  K=None steps=2400   rel=0.0014853
+      AniS_prime  r=0   37.5s steps=1600  rel=0.00179463  L10=0.005416 L07=0.013648
+      AniS_prime  r=1   37.0s steps=1600  rel=0.00131408  L10=0.005417 L07=0.013646
+    AniS_prime  selected r=1 by loss_joint=0.013646
+    AniS_prime    75.0s  K=None steps=1600   rel=0.00131408
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      23.9s  K=None steps=800    rel=0.00132161
+    Mats          43.0s  K=6    steps=       rel=
+    Mats_prime   116.9s  K=4    steps=1600   rel=0.00026959
+DONE 7.7 min

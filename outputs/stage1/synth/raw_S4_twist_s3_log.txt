@@ -1,0 +1,22 @@
+group=synth task=S4_twist_s3 kind=synth key=S4_twist seed=3 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   19.4s steps=1600  rel=0.00070917  L10=0.016884 L07=0.100483
+      Mat         r=1   19.0s steps=1600  rel=0.00105596  L10=0.016886 L07=0.100390
+    Mat         selected r=0 by loss_wls=0.016884
+    Mat           38.4s  K=None steps=1600   rel=0.00070917
+      Mat_prime   r=0   14.3s steps=1200  rel=0.00064375  L10=0.019975 L07=0.063245
+      Mat_prime   r=1   14.3s steps=1200  rel=0.001387    L10=0.019974 L07=0.063250
+    Mat_prime   selected r=0 by loss_joint=0.063245
+    Mat_prime     28.6s  K=None steps=1200   rel=0.00064375
+      AniS        r=0   47.4s steps=2000  rel=0.0019623   L10=0.007593 L07=0.052069
+      AniS        r=1   57.8s steps=2400  rel=0.00128152  L10=0.007588 L07=0.052052
+    AniS        selected r=1 by loss_wls=0.007588
+    AniS         105.7s  K=None steps=2400   rel=0.00128152
+      AniS_prime  r=0   38.9s steps=1600  rel=0.00082138  L10=0.009621 L07=0.037486
+      AniS_prime  r=1   40.2s steps=1600  rel=0.00082445  L10=0.009625 L07=0.037486
+    AniS_prime  selected r=0 by loss_joint=0.037486
+    AniS_prime    79.5s  K=None steps=1600   rel=0.00082138
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      25.8s  K=None steps=800    rel=0.00057863
+    Mats          62.0s  K=6    steps=       rel=
+    Mats_prime   139.8s  K=4    steps=1600   rel=0.00012494
+DONE 8.3 min

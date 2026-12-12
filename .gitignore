@@ -1,7 +1,4 @@
-# 投稿包 git 工作区：只忽略运行产物与本地临时文件。
-# 发布过滤由 tools/release_common.py 统一执行，首行含 # @temporary 的
-# 脚本一律不进 MANIFEST.sha256 与 ZIP（即使被 git 跟踪）。
-
+# Python / editor / OS byproducts
 __pycache__/
 *.py[cod]
 .vscode/
@@ -10,27 +7,34 @@ __pycache__/
 *~
 *.swp
 
-# LaTeX 编译中间产物（保留 .tex / .bib / .cls / .bst / .sty）
+# Local IDE agent runtime cache. Never part of the submission package.
+# .github/workflows IS version-controlled: CI runs the verification chain.
+.github/modernize/
+
+# Author-side full manuscript: submitted through the editorial system, not published.
+# The printed-table numerical contract manuscript/tables_contract.tex IS public
+# and is the input of scripts/verify_results.py. build_cag.sh compiles the full
+# text and therefore cannot run without it.
+manuscript/manuscript.tex
+manuscript/build_cag.sh
+
+# LaTeX build intermediates. Publication figures (*.png / *.svg) ARE
+# version-controlled and must be pushed: scripts/verify_results.py checks
+# the seven printed figures by filename. No compiled manuscript PDF, CAS
+# template files or thumbnails are published in this repository.
 *.aux
 *.bbl
 *.blg
 *.log
 *.out
 *.abs
-*.pdf
-# manuscript/stix.sty
-# manuscript/figs/*
-manuscript/
-*.png
-*.jpeg
+*.synctex.gz
 
 ~$*
 .CAG*
 .w*
-outputs/*
 
 *_tmp.py
 *_temp.py
 scratch_*.py
-*.log
 *.zip

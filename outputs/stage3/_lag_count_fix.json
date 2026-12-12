@@ -1,0 +1,334 @@
+{
+ "D1_loess": {
+  "shape": [
+   125,
+   128
+  ],
+  "cell_m": 125.99812212196748,
+  "target_n_lags": 1626,
+  "si": 0,
+  "split": 0,
+  "matched": true,
+  "rows": [
+   {
+    "n": 32,
+    "polluted": 1626,
+    "real": 125,
+    "geom": 3132,
+    "noise": 7779,
+    "neg": 1470,
+    "w_noise": 5.828666583626608e-16,
+    "w_neg": 6.880618226591786e-16,
+    "tiny": 7.494005416219807e-16,
+    "enum": 239,
+    "pairs": 496,
+    "json_n_lags": 1626
+   },
+   {
+    "n": 128,
+    "polluted": 2158,
+    "real": 1466,
+    "geom": 3132,
+    "noise": 5678,
+    "neg": 921,
+    "w_noise": 6.733826406252917e-17,
+    "w_neg": 1.027035898760245e-16,
+    "tiny": 3.1086244689504383e-15,
+    "enum": 3244,
+    "pairs": 8128,
+    "json_n_lags": 2158
+   },
+   {
+    "n": 512,
+    "polluted": 3132,
+    "real": 3132,
+    "geom": 3132,
+    "noise": 2080,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 5.329070518200751e-15,
+    "enum": 12810,
+    "pairs": 130816,
+    "json_n_lags": 3132
+   },
+   {
+    "n": 2048,
+    "polluted": 3132,
+    "real": 3132,
+    "geom": 3132,
+    "noise": 249,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 5.684341886080802e-14,
+    "enum": -1,
+    "pairs": 2096128,
+    "json_n_lags": 3132
+   },
+   {
+    "n": 8192,
+    "polluted": 3132,
+    "real": 3132,
+    "geom": 3132,
+    "noise": 0,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 0.0,
+    "enum": -1,
+    "pairs": 33550336,
+    "json_n_lags": 3132
+   }
+  ]
+ },
+ "D2_qilian": {
+  "shape": [
+   130,
+   128
+  ],
+  "cell_m": 120.88393641895216,
+  "target_n_lags": 1652,
+  "si": 1,
+  "split": 0,
+  "matched": true,
+  "rows": [
+   {
+    "n": 32,
+    "polluted": 1652,
+    "real": 92,
+    "geom": 3275,
+    "noise": 8053,
+    "neg": 1572,
+    "w_noise": 8.653148619398108e-16,
+    "w_neg": 8.759960886813433e-16,
+    "tiny": 6.412128555821201e-16,
+    "enum": 204,
+    "pairs": 496,
+    "json_n_lags": 1652
+   },
+   {
+    "n": 128,
+    "polluted": 2207,
+    "real": 1522,
+    "geom": 3275,
+    "noise": 6654,
+    "neg": 970,
+    "w_noise": 5.462366533434688e-17,
+    "w_neg": 9.869047747990445e-17,
+    "tiny": 2.9976021664879227e-15,
+    "enum": 3292,
+    "pairs": 8128,
+    "json_n_lags": 2207
+   },
+   {
+    "n": 512,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 2528,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 6.217248937900877e-15,
+    "enum": 12914,
+    "pairs": 130816,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 2048,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 150,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 3.319566843629218e-14,
+    "enum": -1,
+    "pairs": 2096128,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 8192,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 2,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 1.4210854715202004e-14,
+    "enum": -1,
+    "pairs": 33550336,
+    "json_n_lags": 3275
+   }
+  ]
+ },
+ "D3_nemount": {
+  "shape": [
+   140,
+   128
+  ],
+  "cell_m": 112.30130134805455,
+  "target_n_lags": 1588,
+  "si": 2,
+  "split": 0,
+  "matched": true,
+  "rows": [
+   {
+    "n": 32,
+    "polluted": 1588,
+    "real": 119,
+    "geom": 3275,
+    "noise": 8424,
+    "neg": 1639,
+    "w_noise": 5.851452383892994e-16,
+    "w_neg": 6.299368458561593e-16,
+    "tiny": 5.467166856556041e-16,
+    "enum": 225,
+    "pairs": 496,
+    "json_n_lags": 1588
+   },
+   {
+    "n": 128,
+    "polluted": 2233,
+    "real": 1515,
+    "geom": 3275,
+    "noise": 7138,
+    "neg": 959,
+    "w_noise": 5.4729364042775114e-17,
+    "w_neg": 9.404238179087857e-17,
+    "tiny": 3.941291737419306e-15,
+    "enum": 3398,
+    "pairs": 8128,
+    "json_n_lags": 2233
+   },
+   {
+    "n": 512,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 1741,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 5.329070518200751e-15,
+    "enum": 13714,
+    "pairs": 130816,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 2048,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 330,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 4.263256414560601e-14,
+    "enum": -1,
+    "pairs": 2096128,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 8192,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 16,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 1.8474111129762605e-13,
+    "enum": -1,
+    "pairs": 33550336,
+    "json_n_lags": 3275
+   }
+  ]
+ },
+ "D4_shills": {
+  "shape": [
+   140,
+   128
+  ],
+  "cell_m": 112.03717936886581,
+  "target_n_lags": 1545,
+  "si": 3,
+  "split": 0,
+  "matched": true,
+  "rows": [
+   {
+    "n": 32,
+    "polluted": 1545,
+    "real": 117,
+    "geom": 3275,
+    "noise": 8598,
+    "neg": 1697,
+    "w_noise": 6.041764086306739e-16,
+    "w_neg": 7.007928987645674e-16,
+    "tiny": 1.0824674490095276e-15,
+    "enum": 258,
+    "pairs": 496,
+    "json_n_lags": 1545
+   },
+   {
+    "n": 128,
+    "polluted": 2196,
+    "real": 1365,
+    "geom": 3275,
+    "noise": 6786,
+    "neg": 999,
+    "w_noise": 7.880739366347915e-17,
+    "w_neg": 1.0522310392913771e-16,
+    "tiny": 5.88418203051333e-15,
+    "enum": 3332,
+    "pairs": 8128,
+    "json_n_lags": 2196
+   },
+   {
+    "n": 512,
+    "polluted": 3275,
+    "real": 3273,
+    "geom": 3275,
+    "noise": 1485,
+    "neg": 0,
+    "w_noise": 4.884051243141725e-21,
+    "w_neg": -0.0,
+    "tiny": 7.105427357601002e-15,
+    "enum": 13806,
+    "pairs": 130816,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 2048,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 30,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 2.842170943040401e-14,
+    "enum": -1,
+    "pairs": 2096128,
+    "json_n_lags": 3275
+   },
+   {
+    "n": 8192,
+    "polluted": 3275,
+    "real": 3275,
+    "geom": 3275,
+    "noise": 12,
+    "neg": 0,
+    "w_noise": 0.0,
+    "w_neg": -0.0,
+    "tiny": 1.3500311979441904e-13,
+    "enum": -1,
+    "pairs": 33550336,
+    "json_n_lags": 3275
+   }
+  ]
+ }
+}

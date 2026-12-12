@@ -1,0 +1,74 @@
+== sparse: per-window RMSE (AniS / Mat / Mats / IsoS) ==
+   case         grp      AniS      Mat     Mats     IsoS   dMat(%)  dMatS(%)    dSB(%)
+   M1_ridge     方向明显   0.8613   0.9690   0.9876   0.8378     -11.1     -12.8      +2.8
+   M2_stripe    方向明显   1.0161   0.9483   1.1549   1.0126      +7.2     -12.0      +0.3
+   M3_rotate    方向明显   0.8674   1.0364   0.9368   0.9758     -16.3      -7.4     -11.1
+   M4_grid      方向弱    0.9805   1.0342   1.0295   1.0589      -5.2      -4.8      -7.4
+   M5_hole      方向明显   0.6415   0.6015   0.6252   0.7147      +6.7      +2.6     -10.2
+   M6_isohill   方向弱    0.9044   0.9960   0.9265   1.0604      -9.2      -2.4     -14.7
+   M7_gully     方向弱    1.0647   1.0997   1.0826   1.0840      -3.2      -1.7      -1.8
+   M8_plain     方向弱    1.0410   1.0356   1.0702   1.0995      +0.5      -2.7      -5.3
+
+== 7. Main-text table rows -- sparse ==
+   M1_ridge     & Parallel ridges on the northern foothills of the Qilian Mountains & 0.529 & 295.7 & 0.8613 & 0.9690 & 0.9876 & 0.8378 & -11.1 & -12.8 & +2.8 & -17.5 \\
+   M2_stripe    & Linear footslope belt on the northern foothills of the Qinling Mountains & 1.059 & 52.3 & 1.0161 & 0.9483 & 1.1549 & 1.0126 & +7.2 & -12.0 & +0.3 & -7.0 \\
+   M3_rotate    & Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale & 0.397 & 213.7 & 0.8674 & 1.0364 & 0.9368 & 0.9758 & -16.3 & -7.4 & -11.1 & -24.3 \\
+   M4_grid      & Dense fine gullies on the Loess Plateau, with weak directional energy & 0.114 & 67.9 & 0.9805 & 1.0342 & 1.0295 & 1.0589 & -5.2 & -4.8 & -7.4 & -6.3 \\
+   M5_hole      & Banded mountains and supra-basement structure in the Nanling Mountains & 0.995 & 187.5 & 0.6415 & 0.6015 & 0.6252 & 0.7147 & +6.7 & +2.6 & -10.2 & -44.9 \\
+   M6_isohill   & Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast & 0.024 & 142.8 & 0.9044 & 0.9960 & 0.9265 & 1.0604 & -9.2 & -2.4 & -14.7 & -11.3 \\
+   M7_gully     & Disordered gullies on the Loess Plateau, with weak directional energy & 0.085 & 39.2 & 1.0647 & 1.0997 & 1.0826 & 1.0840 & -3.2 & -1.7 & -1.8 & -2.1 \\
+   M8_plain     & Homogeneous microrelief in the Hexi Corridor, gentle but rough & 0.069 & 15.2 & 1.0410 & 1.0356 & 1.0702 & 1.0995 & +0.5 & -2.7 & -5.3 & +0.6 \\
+
+== sparse: grouped win counts and median paired improvement (negative = AniS is more accurate) ==
+   all eight vs Mat   wins 5/8 median   -4.19% (-16.3~7.2)
+   all eight vs Mats  wins 7/8 median   -3.74% (-12.8~2.6)
+   all eight vs IsoS  wins 6/8 median   -6.36% (-14.7~2.8)
+   clear direction vs Mat   wins 2/4 median   -2.23% (-16.3~7.2)
+   clear direction vs Mats  wins 3/4 median   -9.71% (-12.8~2.6)
+   clear direction vs IsoS  wins 2/4 median   -4.95% (-11.1~2.8)
+   weak direction vs Mat   wins 3/4 median   -4.19% (-9.2~0.5)
+   weak direction vs Mats  wins 4/4 median   -2.56% (-4.8~-1.7)
+   weak direction vs IsoS  wins 4/4 median   -6.36% (-14.7~-1.8)
+
+== dense: per-window RMSE (AniS / Mat / Mats / IsoS) ==
+   case         grp      AniS      Mat     Mats     IsoS   dMat(%)  dMatS(%)    dSB(%)
+   M1_ridge     方向明显   0.1740   0.2977   0.1792   0.1276     -41.5      -2.9     +36.4
+   M2_stripe    方向明显   0.1551   0.2162   0.1810   0.1531     -28.2     -14.3      +1.4
+   M3_rotate    方向明显   0.1801   0.2925   0.1612   0.1322     -38.4     +11.7     +36.2
+   M4_grid      方向弱    0.3252   0.6498   0.3784   0.3505     -49.9     -14.0      -7.2
+   M5_hole      方向明显   0.1865   0.1930   0.1398   0.1128      -3.4     +33.4     +65.3
+   M6_isohill   方向弱    0.1704   0.3404   0.1821   0.1592     -50.0      -6.4      +7.0
+   M7_gully     方向弱    0.4521   0.6887   0.5365   0.4803     -34.4     -15.7      -5.9
+   M8_plain     方向弱    0.4607   0.8937   0.4700   0.5012     -48.5      -2.0      -8.1
+
+== 7. Main-text table rows -- dense ==
+   M1_ridge     & Parallel ridges on the northern foothills of the Qilian Mountains & 0.529 & 295.7 & 0.1740 & 0.2977 & 0.1792 & 0.1276 & -41.5 & -2.9 & +36.4 & -82.7 \\
+   M2_stripe    & Linear footslope belt on the northern foothills of the Qinling Mountains & 1.059 & 52.3 & 0.1551 & 0.2162 & 0.1810 & 0.1531 & -28.2 & -14.3 & +1.4 & -84.5 \\
+   M3_rotate    & Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale & 0.397 & 213.7 & 0.1801 & 0.2925 & 0.1612 & 0.1322 & -38.4 & +11.7 & +36.2 & -82.0 \\
+   M4_grid      & Dense fine gullies on the Loess Plateau, with weak directional energy & 0.114 & 67.9 & 0.3252 & 0.6498 & 0.3784 & 0.3505 & -49.9 & -14.0 & -7.2 & -67.5 \\
+   M5_hole      & Banded mountains and supra-basement structure in the Nanling Mountains & 0.995 & 187.5 & 0.1865 & 0.1930 & 0.1398 & 0.1128 & -3.4 & +33.4 & +65.3 & -81.4 \\
+   M6_isohill   & Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast & 0.024 & 142.8 & 0.1704 & 0.3404 & 0.1821 & 0.1592 & -50.0 & -6.4 & +7.0 & -83.0 \\
+   M7_gully     & Disordered gullies on the Loess Plateau, with weak directional energy & 0.085 & 39.2 & 0.4521 & 0.6887 & 0.5365 & 0.4803 & -34.4 & -15.7 & -5.9 & -54.9 \\
+   M8_plain     & Homogeneous microrelief in the Hexi Corridor, gentle but rough & 0.069 & 15.2 & 0.4607 & 0.8937 & 0.4700 & 0.5012 & -48.5 & -2.0 & -8.1 & -54.1 \\
+
+== dense: grouped win counts and median paired improvement (negative = AniS is more accurate) ==
+   all eight vs Mat   wins 8/8 median  -39.99% (-50.0~-3.4)
+   all eight vs Mats  wins 6/8 median   -4.64% (-15.7~33.4)
+   all eight vs IsoS  wins 3/8 median   +4.19% (-8.1~65.3)
+   clear direction vs Mat   wins 4/4 median  -33.34% (-41.5~-3.4)
+   clear direction vs Mats  wins 2/4 median   +4.42% (-14.3~33.4)
+   clear direction vs IsoS  wins 0/4 median  +36.33% (1.4~65.3)
+   weak direction vs Mat   wins 4/4 median  -49.20% (-50.0~-34.4)
+   weak direction vs Mats  wins 4/4 median  -10.22% (-15.7~-2.0)
+   weak direction vs IsoS  wins 3/4 median   -6.54% (-8.1~7.0)
+
+== Density comparison: same windows and same evaluation criterion, differing only in the number of conditioning points ==
+   M1_ridge     AniS 0.8613->0.1740  Mat 0.9690->0.2977  Mats 0.9876->0.1792  IsoS 0.8378->0.1276
+   M2_stripe    AniS 1.0161->0.1551  Mat 0.9483->0.2162  Mats 1.1549->0.1810  IsoS 1.0126->0.1531
+   M3_rotate    AniS 0.8674->0.1801  Mat 1.0364->0.2925  Mats 0.9368->0.1612  IsoS 0.9758->0.1322
+   M4_grid      AniS 0.9805->0.3252  Mat 1.0342->0.6498  Mats 1.0295->0.3784  IsoS 1.0589->0.3505
+   M5_hole      AniS 0.6415->0.1865  Mat 0.6015->0.1930  Mats 0.6252->0.1398  IsoS 0.7147->0.1128
+   M6_isohill   AniS 0.9044->0.1704  Mat 0.9960->0.3404  Mats 0.9265->0.1821  IsoS 1.0604->0.1592
+   M7_gully     AniS 1.0647->0.4521  Mat 1.0997->0.6887  Mats 1.0826->0.5365  IsoS 1.0840->0.4803
+   M8_plain     AniS 1.0410->0.4607  Mat 1.0356->0.8937  Mats 1.0702->0.4700  IsoS 1.0995->0.5012
+

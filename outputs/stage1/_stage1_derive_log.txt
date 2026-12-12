@@ -1,0 +1,5 @@
+synth_hole: 240 rows (20 tasks × 4 models × 3 splits) -> raw_hole.csv
+  wrote stage1_summary.md
+dem_morph: 192 rows (8 tasks × 8 models × 3 splits) -> raw_morph.csv
+  wrote stage1_summary.md
+done

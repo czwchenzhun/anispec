@@ -1,0 +1,5 @@
+group=synth tasks=45 rows=1080 (expect 1080) cols=34
+non-finite=0 inconsistent=0 []
+max recompute diff = 4.66e-05
+wrote raw_all.csv (1080) | mats_all.csv (450)
+summary done

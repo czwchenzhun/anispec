@@ -1,0 +1,11 @@
+task,model,K,loss_wls,loss_joint,steps,rel,selected
+S7_ahole_s1,Mats,2,0.01423103,,,,0
+S7_ahole_s1,Mats,3,0.01355993,,,,0
+S7_ahole_s1,Mats,4,0.01323683,,,,1
+S7_ahole_s1,Mats,5,0.01383971,,,,0
+S7_ahole_s1,Mats,6,0.01331913,,,,0
+S7_ahole_s1,Mats_prime,2,0.01423103,0.10219258,800,1.5e-07,0
+S7_ahole_s1,Mats_prime,3,0.01355993,0.09068169,1200,9.752e-05,0
+S7_ahole_s1,Mats_prime,4,0.01323683,0.09068135,800,1.389e-05,0
+S7_ahole_s1,Mats_prime,5,0.01383971,0.07136824,1200,0.00074296,1
+S7_ahole_s1,Mats_prime,6,0.01331913,0.07139979,1200,0.00071252,0

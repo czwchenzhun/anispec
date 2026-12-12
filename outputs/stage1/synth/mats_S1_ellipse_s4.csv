@@ -1,0 +1,11 @@
+task,model,K,loss_wls,loss_joint,steps,rel,selected
+S1_ellipse_s4,Mats,2,0.00308943,,,,0
+S1_ellipse_s4,Mats,3,0.00207002,,,,0
+S1_ellipse_s4,Mats,4,0.00099466,,,,1
+S1_ellipse_s4,Mats,5,0.00099482,,,,0
+S1_ellipse_s4,Mats,6,0.00103049,,,,0
+S1_ellipse_s4,Mats_prime,2,0.00308943,0.00836901,800,0.00062079,0
+S1_ellipse_s4,Mats_prime,3,0.00207002,0.00595109,1200,0.00147834,0
+S1_ellipse_s4,Mats_prime,4,0.00099466,0.00371353,800,4.301e-05,1
+S1_ellipse_s4,Mats_prime,5,0.00099482,0.00371365,800,5.084e-05,0
+S1_ellipse_s4,Mats_prime,6,0.00103049,0.00372013,1200,0.0015415,0

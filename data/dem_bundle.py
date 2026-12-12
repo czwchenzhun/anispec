@@ -1,17 +1,20 @@
 # -*- coding: utf-8 -*-
-"""随包最小 DEM 数据集的窗口清单与重建工具。
+"""Window inventory and rebuild tools for the bundled minimal DEM data set.
 
-论文只用到 Copernicus DEM GLO-30 的若干 128x128（或分辨率扫描档）窗口。
-本模块列出**全部**被任一论文实验/图读取的原生像素块，并可从公开瓦片逐位
-重建 `dem_native_windows.npz`。`paperlib/dem.py::read_native` 按键取回这些
-像素块，其后的投影、聚合、重采样、去趋势与标准化仍由原代码完成。
+The paper uses several 128x128 (or resolution-scan) windows of the Copernicus
+DEM GLO-30. This module lists **all** native pixel blocks read by any paper
+experiment or figure and can rebuild `dem_native_windows.npz` bit-exactly from
+the public tiles. `paperlib/dem.py::read_native` retrieves these blocks by key;
+projection, aggregation, resampling, detrending and standardisation are then
+performed by the original code.
 
-用法（在投稿包根目录）：
+Usage (from the root of the submission package):
 
     python data/build_native_from_tiles.py --tile-dir /path/to/GLO30/tiles
     python data/build_native_from_tiles.py --verify
 
-`--verify` 只检查随包 npz 的形状、有限性与清单一致性，不需要瓦片。
+`--verify` only checks the shape, finiteness and manifest consistency of the
+bundled npz; no tiles are needed.
 """
 from __future__ import annotations
 
@@ -33,11 +36,11 @@ KM_PER_DEG_LAT = 110.574
 TILE_NAME = re.compile(r'_N(\d+)_00_E(\d+)_00_')
 
 # ---------------------------------------------------------------------------
-# 窗口来源（坐标单位：度；格距单位：米）
-#   A = paperlib/dem.py::WINDOWS，正文 tab:dem 的 24 个窗口
-#   B = outputs/dem_morphology_sites.json，正文 tab:dem_morph / 图 17 的 8 个窗口
-#   C = C_EARLY，补材光滑度扫描与低信噪比边界的 8 个窗口（坐标随包内嵌）
-#   D = D_RESOLUTION 的额外格距档（站点已在 C 中，坐标随包内嵌）
+# Window sources (coordinates in degrees; cell size in metres)
+#   A = paperlib/dem.py::WINDOWS, the 24 windows of main-text tab:dem
+#   B = outputs/dem_morphology_sites.json, the 8 windows of main-text tab:dem_morph / Fig. 17
+#   C = C_EARLY, the 8 windows of the supplement's smoothness scan and low-SNR boundary (coordinates embedded in the package)
+#   D = D_RESOLUTION, extra cell-size levels (sites already in C; coordinates embedded in the package)
 # ---------------------------------------------------------------------------
 A_WINDOWS = [
     ('D1_loess_w0', 108.00, 35.00), ('D1_loess_w1', 108.35, 35.00),
@@ -79,7 +82,7 @@ D_RESOLUTION = [
 
 
 def specs():
-    """[(name, lon0, lat0, cell_m, n, source)]，覆盖论文全部 DEM 读取。"""
+    """[(name, lon0, lat0, cell_m, n, source)], covering every DEM read in the paper."""
     out = []
     for name, lo, la in A_WINDOWS:
         out.append((name, lo, la, 120.0, 128, 'A:24-windows'))
@@ -93,7 +96,7 @@ def specs():
 
 
 def native_geometry(lon0, lat0, cell_m, n):
-    """复刻 paperlib/dem.py::dem_field 的 bx/by 计算，返回 (dlon,dlat,ncol,nrow)。"""
+    """Reproduce the bx/by computation of paperlib/dem.py::dem_field; returns (dlon,dlat,ncol,nrow)."""
     lat_c = lat0 + 0.5 * n * cell_m / 111320.0
     dx_m = 111320.0 * math.cos(math.radians(lat_c)) * DEG_PER_PIX
     dy_m = KM_PER_DEG_LAT * 1000.0 * DEG_PER_PIX
@@ -107,7 +110,7 @@ def native_geometry(lon0, lat0, cell_m, n):
 
 
 def key_for(lon0, lat0, dlon, dlat):
-    """与 paperlib/dem.py::native_key 完全相同的键格式。"""
+    """Key format identical to paperlib/dem.py::native_key."""
     ncol = int(round(dlon / DEG_PER_PIX))
     nrow = int(round(dlat / DEG_PER_PIX))
     return '%.6f_%.6f_%d_%d' % (lon0, lat0, ncol, nrow)
@@ -120,9 +123,10 @@ def tile_list(lon0, lat0, dlon, dlat):
 
 
 def read_native_from_tiles(tile_dir, lon0, lat0, dlon, dlat):
-    """逐位复刻作者环境中 paperlib/dem.py::read_native 的瓦片拼接逻辑。
+    """Bit-exactly reproduce the tile-mosaic logic of paperlib/dem.py::read_native
+    from the author's environment.
 
-    行 0 为北；瓦片 (L,E) 覆盖 lon [E,E+1], lat [L,L+1]。
+    Row 0 is north; tile (L,E) covers lon [E,E+1], lat [L,L+1].
     """
     import tifffile
     idx = {}
@@ -136,7 +140,7 @@ def read_native_from_tiles(tile_dir, lon0, lat0, dlon, dlat):
     for L, E in tile_list(lon0, lat0, dlon, dlat):
         p = idx.get((L, E))
         if p is None:
-            raise KeyError('缺少瓦片 N%02d E%03d' % (L, E))
+            raise KeyError('missing tile N%02d E%03d' % (L, E))
         lon_l, lon_r = max(lon0, E), min(lon0 + dlon, E + 1)
         lat_b, lat_t = max(lat0, L), min(lat0 + dlat, L + 1)
         c0 = int(round((lon_l - E) / DEG_PER_PIX))
@@ -150,9 +154,9 @@ def read_native_from_tiles(tile_dir, lon0, lat0, dlon, dlat):
         out[o_r0:o_r0 + sub.shape[0], o_c0:o_c0 + sub.shape[1]] = sub
         del a
     if np.isnan(out).any():
-        raise ValueError('窗口内存在缺测像素: %d' % int(np.isnan(out).sum()))
+        raise ValueError('missing pixels inside window: %d' % int(np.isnan(out).sum()))
     if out.min() < -500.0:
-        raise ValueError('窗口内疑似 nodata（min=%.1f）' % out.min())
+        raise ValueError('suspected nodata inside window (min=%.1f)' % out.min())
     return out
 
 
@@ -179,8 +183,10 @@ def build(tile_dir, out_path=BUNDLE, manifest_path=MANIFEST):
     doc = dict(
         product='Copernicus DEM GLO-30 (Copernicus DSM COG 10)',
         citation='European Space Agency, 2020; DOI 10.5270/ESA-c5d3d65',
-        note=('每个数组是 read_native 返回的原生像素块（行 0 为北，float32 米），'
-              '未经投影/聚合/去趋势；后续处理由 paperlib/dem.py::dem_field 完成。'),
+        note=('Each array is the native pixel block returned by read_native '
+              '(row 0 is north, float32 metres), without projection, '
+              'aggregation or detrending; further processing is done by '
+              'paperlib/dem.py::dem_field.'),
         key_format='%.6f_%.6f_<ncol>_<nrow> (lon0, lat0, dlon, dlat)',
         n_arrays=len(arrays), n_specs=len(specs()), windows=recs)
     with open(manifest_path, 'w', encoding='utf-8') as fh:

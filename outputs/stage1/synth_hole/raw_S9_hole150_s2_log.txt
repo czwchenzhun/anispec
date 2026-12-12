@@ -1,0 +1,22 @@
+group=synth_hole task=S9_hole150_s2 kind=synth key=S9_hole150 seed=2 grid=(96, 96) n_loocv=400 floor=0.020000
+      Mat         r=0   13.5s steps=1200  rel=0.00196453  L10=0.011691 L07=0.119636
+      Mat         r=1   17.7s steps=1600  rel=0.00102534  L10=0.011692 L07=0.119685
+    Mat         selected r=0 by loss_wls=0.011691
+    Mat           31.2s  K=None steps=1200   rel=0.00196453
+      Mat_prime   r=0   13.7s steps=1200  rel=0.00061786  L10=0.016605 L07=0.107303
+      Mat_prime   r=1   13.4s steps=1200  rel=0.00079057  L10=0.016605 L07=0.107305
+    Mat_prime   selected r=0 by loss_joint=0.107303
+    Mat_prime     27.1s  K=None steps=1200   rel=0.00061786
+      AniS        r=0   48.5s steps=2000  rel=0.0018422   L10=0.005695 L07=0.103787
+      AniS        r=1   47.0s steps=2000  rel=0.00144677  L10=0.005691 L07=0.103835
+    AniS        selected r=1 by loss_wls=0.005691
+    AniS          95.9s  K=None steps=2000   rel=0.00144677
+      AniS_prime  r=0   37.3s steps=1600  rel=0.000264    L10=0.010904 L07=0.072202
+      AniS_prime  r=1   38.3s steps=1600  rel=0.00020707  L10=0.010902 L07=0.072200
+    AniS_prime  selected r=1 by loss_joint=0.072200
+    AniS_prime    76.1s  K=None steps=1600   rel=0.00020707
+    IsoS             0.0s  K=None steps=       rel=
+    IsoS_prime      23.6s  K=None steps=800    rel=0.0005329
+    Mats          49.5s  K=6    steps=       rel=
+    Mats_prime   102.3s  K=4    steps=1600   rel=8.338e-05
+DONE 7.1 min

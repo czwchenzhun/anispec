@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "stage": "stage1",
+ "group": "dem_size",
+ "site": "D1_loess",
+ "split": 0,
+ "n": 4096,
+ "protocol_version": 2,
+ "budget": {
+  "particles": 24,
+  "iters": 150,
+  "restarts": 2,
+  "N": 256,
+  "n_starts": 2,
+  "conv": {
+   "chunk": 400,
+   "max_chunks": 12,
+   "tol": 0.002
+  }
+ },
+ "delta": 0.02,
+ "n_lags": 3132,
+ "loocv_n": 600,
+ "n_eval": 4000,
+ "n_pool": 12000,
+ "emp_dev_ref": 0.032176149080285724,
+ "K_selected": {
+  "Mat": "NA",
+  "Mat_prime": "NA",
+  "Mats": 6,
+  "Mats_prime": 6,
+  "IsoS": "NA",
+  "IsoS_prime": "NA",
+  "AniS": "NA",
+  "AniS_prime": "NA"
+ },
+ "rmse_eval": {
+  "Mat": 0.50905422,
+  "Mat_prime": 0.27136278,
+  "Mats": 0.29260963,
+  "Mats_prime": 0.2616397,
+  "IsoS": 0.25882037,
+  "IsoS_prime": 0.25354878,
+  "AniS": 0.25193746,
+  "AniS_prime": 0.23587587
+ },
+ "raw_rows": 8,
+ "runtime_s": 501.24
+}

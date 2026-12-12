@@ -1,0 +1,84 @@
+{
+ "site": "D1_loess",
+ "group": "dense",
+ "grid": [
+  125,
+  128
+ ],
+ "cell_km": 0.12599812212196748,
+ "delta": 0.02,
+ "seed": 11,
+ "lon0": 108.35,
+ "lat0": 35.35,
+ "n_cond": 4000,
+ "n_eval": 12000,
+ "sigma": 79.71771584155518,
+ "var_cond": 0.9999999999999999,
+ "rmse_const": 1.002827207293786,
+ "calib": "WLS",
+ "alpha": 1.0,
+ "models": {
+  "Mat": "Mat",
+  "Mats": "Mats(K)",
+  "IsoS": "IsoS",
+  "AniS": "AniS"
+ },
+ "budget": {
+  "particles": 24,
+  "iters": 150,
+  "restarts": 2,
+  "N": 256,
+  "n_starts": 2,
+  "conv": {
+   "chunk": 400,
+   "max_chunks": 12,
+   "tol": 0.002
+  }
+ },
+ "metrics": {
+  "Mat": {
+   "K": "NA",
+   "rmse": 0.5127837596201387,
+   "krig_var_mean": 0.5266912018656731,
+   "rmse_const": 1.002827207293786,
+   "absolute_imp": 48.866189918806754,
+   "tau2": 0.5035792589187622,
+   "n_steps": 1200,
+   "runtime_s": 45.42,
+   "paired_imp": 0.0
+  },
+  "Mats": {
+   "K": 6,
+   "rmse": 0.28010039084875055,
+   "krig_var_mean": 0.08795460274629295,
+   "rmse_const": 1.002827207293786,
+   "absolute_imp": 72.06892784604187,
+   "tau2": 0.020010514184832573,
+   "n_steps": "NA",
+   "runtime_s": 53.97,
+   "paired_imp": -45.376508987678534
+  },
+  "IsoS": {
+   "K": "NA",
+   "rmse": 0.26446970404262565,
+   "krig_var_mean": 0.11802141448110343,
+   "rmse_const": 1.002827207293786,
+   "absolute_imp": 73.62758986602293,
+   "tau2": 0.06583429974402423,
+   "n_steps": "NA",
+   "runtime_s": 0.07,
+   "paired_imp": -48.42471137569953
+  },
+  "AniS": {
+   "K": "NA",
+   "rmse": 0.25340214147478946,
+   "krig_var_mean": 0.07078958481022467,
+   "rmse_const": 1.002827207293786,
+   "absolute_imp": 74.73122591491943,
+   "tau2": 0.025338051840662956,
+   "n_steps": 2000,
+   "runtime_s": 119.73,
+   "paired_imp": -50.583040761176726
+  }
+ }
+}

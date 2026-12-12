@@ -1,0 +1,38 @@
+{
+ "field": "D1_loess",
+ "source": "stage2_spatial_fields.py",
+ "grid": [
+  125,
+  128
+ ],
+ "cell_km": 0.12599812212196748,
+ "delta": 0.02,
+ "models": [
+  "Mat",
+  "Mats",
+  "IsoS",
+  "AniS"
+ ],
+ "labels": {
+  "Mat": "Mat",
+  "Mats": "Mats(K)",
+  "IsoS": "IsoS",
+  "AniS": "AniS"
+ },
+ "budget": {
+  "particles": 24,
+  "iters": 150,
+  "restarts": 2,
+  "N": 256,
+  "n_starts": 2,
+  "conv": {
+   "chunk": 400,
+   "max_chunks": 12,
+   "tol": 0.002
+  }
+ },
+ "seed": 11,
+ "n_dense": 4000,
+ "n_sparse": 64,
+ "note": "same seed=11 prefix; the sparse 64 points are a subset of the dense 25% conditioning set;the trend surface and standardisation scale of each group are estimated only from conditioning points of that group"
+}

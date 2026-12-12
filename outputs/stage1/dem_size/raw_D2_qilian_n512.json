@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "stage": "stage1",
+ "group": "dem_size",
+ "site": "D2_qilian",
+ "split": 0,
+ "n": 512,
+ "protocol_version": 2,
+ "budget": {
+  "particles": 24,
+  "iters": 150,
+  "restarts": 2,
+  "N": 256,
+  "n_starts": 2,
+  "conv": {
+   "chunk": 400,
+   "max_chunks": 12,
+   "tol": 0.002
+  }
+ },
+ "delta": 0.02,
+ "n_lags": 3275,
+ "loocv_n": 512,
+ "n_eval": 4160,
+ "n_pool": 12480,
+ "emp_dev_ref": 0.3078926792490048,
+ "K_selected": {
+  "Mat": "NA",
+  "Mat_prime": "NA",
+  "Mats": 4,
+  "Mats_prime": 5,
+  "IsoS": "NA",
+  "IsoS_prime": "NA",
+  "AniS": "NA",
+  "AniS_prime": "NA"
+ },
+ "rmse_eval": {
+  "Mat": 0.45784338,
+  "Mat_prime": 0.37373316,
+  "Mats": 0.40792057,
+  "Mats_prime": 0.28456678,
+  "IsoS": 0.33251427,
+  "IsoS_prime": 0.31587417,
+  "AniS": 0.32782712,
+  "AniS_prime": 0.28059327
+ },
+ "raw_rows": 8,
+ "runtime_s": 445.21
+}

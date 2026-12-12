@@ -1,0 +1,258 @@
+[
+ {
+  "name": "M1_ridge",
+  "lon0": 100.05,
+  "lat0": 38.36,
+  "label": "Parallel ridges on the northern foothills of the Qilian Mountains",
+  "label_en": "Parallel ridges (Qilian)",
+  "group": "方向明显",
+  "kurt": 2.3927156627300885,
+  "p99_p1": 4.166344410474557,
+  "site": "T38100_u05_v36",
+  "tile": [
+   38,
+   100
+  ],
+  "A_var_near": 0.4774773962307663,
+  "A_var_mid": 0.5289448527146405,
+  "A_var_far": 0.5275376436166439,
+  "A_struct": 0.10902778882106567,
+  "theta_mid_deg": 157.5,
+  "strike_deg": 131.90647216225437,
+  "dtheta_nf_deg": 30.0,
+  "bimodal": 0.1868819884462539,
+  "rough": 0.0888905973024235,
+  "gamma_max_ratio": 1.4407997937863832,
+  "relief_m": 295.70000741305637,
+  "slope_rms_m": 70.45209556179695,
+  "cell_km": 0.12111910859716303,
+  "shape": [
+   130,
+   128
+  ]
+ },
+ {
+  "name": "M2_stripe",
+  "lon0": 109.05,
+  "lat0": 34.05,
+  "label": "Linear footslope belt on the northern foothills of the Qinling Mountains",
+  "label_en": "Linear footslope (Qinling)",
+  "group": "方向明显",
+  "kurt": 2.0752454326357324,
+  "p99_p1": 3.6409711865589274,
+  "site": "T34109_u05_v05",
+  "tile": [
+   34,
+   109
+  ],
+  "A_var_near": 1.2835486892566839,
+  "A_var_mid": 1.0590485226949724,
+  "A_var_far": 0.6887016935443058,
+  "A_struct": 0.5434507593408996,
+  "theta_mid_deg": 142.5,
+  "strike_deg": 138.16571813971623,
+  "dtheta_nf_deg": 0.0,
+  "bimodal": 0.1496236887996319,
+  "rough": 0.09217927838370653,
+  "gamma_max_ratio": 1.472350933369714,
+  "relief_m": 52.32809615927125,
+  "slope_rms_m": 13.050419266303095,
+  "cell_km": 0.12799859153478724,
+  "shape": [
+   123,
+   128
+  ]
+ },
+ {
+  "name": "M3_rotate",
+  "lon0": 116.05,
+  "lat0": 31.05,
+  "label": "Dendritic ridges in the Dabie Mountains, with the dominant direction rotating with scale",
+  "label_en": "Dendritic ridges (Dabie)",
+  "group": "方向明显",
+  "kurt": 2.4353069849415725,
+  "p99_p1": 4.18653576193368,
+  "site": "T31116_u05_v05",
+  "tile": [
+   31,
+   116
+  ],
+  "A_var_near": 0.712248476112469,
+  "A_var_mid": 0.3974829534794109,
+  "A_var_far": 0.6537189687752327,
+  "A_struct": 0.24546544423676966,
+  "theta_mid_deg": 22.5,
+  "strike_deg": 28.813595360563795,
+  "dtheta_nf_deg": 90.0,
+  "bimodal": 0.3454374686983466,
+  "rough": 0.07371263864251217,
+  "gamma_max_ratio": 1.6095639741682728,
+  "relief_m": 213.66343753489096,
+  "slope_rms_m": 47.40640133358457,
+  "cell_km": 0.13236192843639608,
+  "shape": [
+   119,
+   128
+  ]
+ },
+ {
+  "name": "M4_grid",
+  "lon0": 110.05,
+  "lat0": 36.36,
+  "label": "Dense fine gullies on the Loess Plateau, with weak directional energy",
+  "label_en": "Dense gullies (Loess)",
+  "group": "方向弱",
+  "kurt": 2.5120388357125907,
+  "p99_p1": 4.3914906113722,
+  "site": "T36110_u05_v36",
+  "tile": [
+   36,
+   110
+  ],
+  "A_var_near": 0.4369977309778912,
+  "A_var_mid": 0.11363423269386529,
+  "A_var_far": 0.4142337535057419,
+  "A_struct": 0.2828073608549758,
+  "theta_mid_deg": 97.5,
+  "strike_deg": 92.12555511180582,
+  "dtheta_nf_deg": 75.0,
+  "bimodal": 6.291417031309871,
+  "rough": 0.3260188175461335,
+  "gamma_max_ratio": 1.440426722425811,
+  "relief_m": 67.87360291892908,
+  "slope_rms_m": 34.20994052295946,
+  "cell_km": 0.12439908552394917,
+  "shape": [
+   126,
+   128
+  ]
+ },
+ {
+  "name": "M5_hole",
+  "lon0": 114.05,
+  "lat0": 26.05,
+  "label": "Banded mountains and supra-basement structure in the Nanling Mountains",
+  "label_en": "Banded hills (Nanling)",
+  "group": "方向明显",
+  "kurt": 2.6836718933530506,
+  "p99_p1": 4.402968843618528,
+  "site": "T26114_u05_v05",
+  "tile": [
+   26,
+   114
+  ],
+  "A_var_near": 0.8234199958737183,
+  "A_var_mid": 0.9954657496872424,
+  "A_var_far": 1.0908013433365622,
+  "A_struct": 0.19118435745098528,
+  "theta_mid_deg": 22.5,
+  "strike_deg": 20.648909207738313,
+  "dtheta_nf_deg": 15.0,
+  "bimodal": 0.08300295899616592,
+  "rough": 0.047006547776401425,
+  "gamma_max_ratio": 2.2192827065467795,
+  "relief_m": 187.52722555576372,
+  "slope_rms_m": 32.775859417952184,
+  "cell_km": 0.1110579912586742,
+  "shape": [
+   141,
+   128
+  ]
+ },
+ {
+  "name": "M6_isohill",
+  "lon0": 117.05,
+  "lat0": 24.36,
+  "label": "Dendritic valleys in the Fujian--Jiangxi mountains, with the smallest directional contrast",
+  "label_en": "Dendritic valleys (SE hills)",
+  "group": "方向弱",
+  "kurt": 2.538870049129372,
+  "p99_p1": 4.486910216496826,
+  "site": "T24117_u05_v36",
+  "tile": [
+   24,
+   117
+  ],
+  "A_var_near": 0.44922309598258303,
+  "A_var_mid": 0.02389458061152667,
+  "A_var_far": 0.21018467634253607,
+  "A_struct": 0.12777028728689613,
+  "theta_mid_deg": 142.5,
+  "strike_deg": 97.99762481090835,
+  "dtheta_nf_deg": 75.0,
+  "bimodal": 8.061604385021887,
+  "rough": 0.11171073938859448,
+  "gamma_max_ratio": 1.3783701101357757,
+  "relief_m": 142.75052481718285,
+  "slope_rms_m": 39.107862304334795,
+  "cell_km": 0.11261558214255687,
+  "shape": [
+   140,
+   128
+  ]
+ },
+ {
+  "name": "M7_gully",
+  "lon0": 110.36,
+  "lat0": 37.67,
+  "label": "Disordered gullies on the Loess Plateau, with weak directional energy",
+  "label_en": "Disordered gullies (Loess)",
+  "group": "方向弱",
+  "kurt": 2.592812105261917,
+  "p99_p1": 4.409831673196333,
+  "site": "T37110_u36_v67",
+  "tile": [
+   37,
+   110
+  ],
+  "A_var_near": 0.28475067031390544,
+  "A_var_mid": 0.08490472268466166,
+  "A_var_far": 0.31051378350436115,
+  "A_struct": 0.17300558930588142,
+  "theta_mid_deg": 22.5,
+  "strike_deg": 103.33490981595267,
+  "dtheta_nf_deg": 15.0,
+  "bimodal": 0.5294032094639793,
+  "rough": 0.38575900766825283,
+  "gamma_max_ratio": 1.2766708444574582,
+  "relief_m": 39.20201985349311,
+  "slope_rms_m": 22.581145204803065,
+  "cell_km": 0.12226757988071249,
+  "shape": [
+   129,
+   128
+  ]
+ },
+ {
+  "name": "M8_plain",
+  "lon0": 100.67,
+  "lat0": 40.36,
+  "label": "Homogeneous microrelief in the Hexi Corridor, gentle but rough",
+  "label_en": "Homogeneous microrelief",
+  "group": "方向弱",
+  "kurt": 3.663277162145326,
+  "p99_p1": 4.877738049577998,
+  "site": "T40100_u67_v36",
+  "tile": [
+   40,
+   100
+  ],
+  "A_var_near": 0.21483799895443426,
+  "A_var_mid": 0.0691607093122221,
+  "A_var_far": 0.04202667461147767,
+  "A_struct": 0.1777651015007575,
+  "theta_mid_deg": 52.5,
+  "strike_deg": 57.734052679630196,
+  "dtheta_nf_deg": 75.0,
+  "bimodal": 1.5164565917144175,
+  "rough": 0.5858867446431714,
+  "gamma_max_ratio": 1.061958469652189,
+  "relief_m": 15.191233494300556,
+  "slope_rms_m": 10.52305158935035,
+  "cell_km": 0.11769156669351968,
+  "shape": [
+   134,
+   128
+  ]
+ }
+]

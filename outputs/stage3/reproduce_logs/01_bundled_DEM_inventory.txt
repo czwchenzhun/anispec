@@ -1,0 +1,10 @@
+$ python data/build_native_from_tiles.py --verify
+
+{
+ "n_arrays": 44,
+ "n_manifest": 44,
+ "missing": [],
+ "bad": [],
+ "extra": [],
+ "ok": true
+}

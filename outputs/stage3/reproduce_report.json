@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": "bundled DEM inventory",
+   "cmd": "data/build_native_from_tiles.py --verify",
+   "returncode": 0,
+   "seconds": 1.1,
+   "log": "outputs/stage3/reproduce_logs/01_bundled_DEM_inventory.txt",
+   "tail": "}"
+  },
+  {
+   "step": "independent table recomputation",
+   "cmd": "scripts/verify_results.py",
+   "returncode": 0,
+   "seconds": 4.8,
+   "log": "outputs/stage3/reproduce_logs/02_independent_table_recomputation.txt",
+   "tail": "  tab:sparse_n       126 checks, 0 failed"
+  }
+ ],
+ "note": "All steps run from the package root. Verification scripts write reports under outputs/; --figures overwrites the printed PNGs in manuscript/figs/."
+}

@@ -1,7 +1,7 @@
 {
  "product": "Copernicus DEM GLO-30 (Copernicus DSM COG 10)",
  "citation": "European Space Agency, 2020; DOI 10.5270/ESA-c5d3d65",
- "note": "每个数组是 read_native 返回的原生像素块（行 0 为北，float32 米），未经投影/聚合/去趋势；后续处理由 paperlib/dem.py::dem_field 完成。",
+ "note": "Each array is the native pixel block returned by read_native (row 0 is north, float32 metres), without projection, aggregation or detrending; further processing is done by paperlib/dem.py::dem_field.",
  "key_format": "%.6f_%.6f_<ncol>_<nrow> (lon0, lat0, dlon, dlat)",
  "n_arrays": 44,
  "n_specs": 46,
