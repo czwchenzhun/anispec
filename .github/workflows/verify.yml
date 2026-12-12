@@ -25,6 +25,12 @@ jobs:
       - name: Verify bundled DEM and recompute every printed table
         run: python reproduce.py
 
+      - name: Show verification details
+        if: always()
+        run: |
+          cat outputs/stage3/verify_results.md || true
+          cat outputs/stage3/reproduce_logs/02_independent_table_recomputation.txt || true
+
       - name: Upload verification reports
         if: always()
         uses: actions/upload-artifact@v4
