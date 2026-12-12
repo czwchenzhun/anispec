@@ -1,5 +1,7 @@
 # Submission package overview
 
+[![DOI](https://zenodo.org/badge/github/1481607474.svg)](https://doi.org/10.5281/zenodo.25113240)
+
 This directory contains the reproducible materials for *Differentiable anisotropic variogram fitting and kriging from non-negative spectra*. It provides the printed-table numerical contract, the source of a general-purpose geostatistical package, a paper-specific adapter layer, experiment scripts, all raw result tables, and the minimal data needed to redraw the figures. The full manuscript text is submitted separately through the editorial system and is not published in this repository.
 
 ## 1. Package layout
@@ -44,6 +46,7 @@ For editorial verification, `scripts/verify_results.py` reads the six tabular en
 
 - Repository: <https://github.com/czwchenzhun/anispec.git>
 - Versioned release accompanying this submission (tag `v1.0.0`): <https://github.com/czwchenzhun/anispec/tree/v1.0.0>
+- Permanent citable archive of this version (Zenodo v1.0.0 DOI): <https://doi.org/10.5281/zenodo.25113241>
 - `krigax` source package: <https://github.com/czwchenzhun/krigax.git>
 
 On a fresh clone, `python reproduce.py` recomputes all printed tables from the bundled raw files and exits 0; the same command runs in CI on every push (`.github/workflows/verify.yml`). `outputs/stage3/_dem_morphology_scan.json`, `_dem_morphology_shortlist.json` and the `*_rerun.json` / `*_wls.json` files are intermediate window-selection and independent-WLS diagnostics, not sources of printed numbers.
